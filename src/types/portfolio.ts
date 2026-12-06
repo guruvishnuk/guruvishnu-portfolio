@@ -36,13 +36,18 @@ export interface TimelineMilestone {
 }
 
 export interface MetricCard {
+  id: string;
+  project: string;
   label: string;
-  value: number;
-  suffix: string;
-  prefix?: string;
+  headline: string;
   detail: string;
-  sparkline: number[];
   category: 'performance' | 'velocity' | 'quality';
+  implementation: {
+    problem: string;
+    steps: string[];
+    outcome: string;
+    techUsed: string[];
+  };
 }
 
 export interface PhilosophyItem {
