@@ -64,16 +64,16 @@ function getStaticResponse(query: string): string {
 
   // 5. PROJECTS & CODELAB
   if (q.includes('codelab') || q.includes('learning platform') || q.includes('collaboration')) {
-    return "CodeLab is Guruvishnu's collaborative developer learning platform built with React, TypeScript, and Tailwind CSS. It features architectural deep-dives, interactive code exercises, and platform philosophy.";
+    return "CodeLab is Guruvishnu's full-stack coding platform built with Next.js 14 (App Router, NextAuth v5 Google/GitHub OAuth, CodeMirror Python editor) and FastAPI + SQLAlchemy + Alembic + Supabase PostgreSQL, with GitHub Actions CI and Vercel/Render deployment.";
   }
 
-  if (q.includes('project') || q.includes('build') || q.includes('apps') || q.includes('voting') || q.includes('fresh bites')) {
-    return "Guruvishnu's featured projects include:\n• 🌟 **Interactive Portfolio:** 3D WebGL scenes, interactive CLI terminal, and AI assistant.\n• 💻 **CodeLab:** Developer learning platform and architectural showcase.\n• 🥗 **Fresh Bites:** Fast e-commerce food ordering app with optimized state.\n• 🗳️ **Secure E-Voting:** Biometric iris-verified and encrypted voting platform.";
+  if (q.includes('project') || q.includes('build') || q.includes('apps') || q.includes('voting') || q.includes('fresh bites') || q.includes('saree') || q.includes('ems')) {
+    return "Guruvishnu's real projects include:\n• 💻 **CodeLab:** Next.js 14 + FastAPI + Supabase PostgreSQL interactive Python coding platform.\n• 🛍️ **ShreevaFashions:** React 19 + FastAPI + SQLite saree storefront, WhatsApp lead modal & admin CRUD portal.\n• 👥 **EMS:** Java Spring Boot + JPA + MySQL REST API with React 19 + TypeScript + shadcn/ui frontend.\n• 🥗 **Fresh Bites:** React 18 + TypeScript + Vite + R3F recipe & kit platform.\n• 🗳️ **Secure E-Voting:** Django 4.2 + Pillow iris biometric voting & PDF report system.\n• 🌟 **Interactive Portfolio:** React 19 + TypeScript + Vite with live GitHub/Dev.to data & Nodemailer SMTP.";
   }
 
   // 6. TECH STACK
   if (q.includes('skill') || q.includes('stack') || q.includes('language') || q.includes('react') || q.includes('tech') || q.includes('frontend')) {
-    return 'My core stack includes React.js, TypeScript, Next.js, JavaScript (ES6+), HTML5, CSS3, Three.js/R3F, and Tailwind CSS v4. On the backend side, I work with Java, Spring Boot, REST APIs, MySQL, and PostgreSQL.';
+    return 'Core stack includes React 18/19, TypeScript, Next.js 14/16, Tailwind CSS v3/v4, shadcn/ui, Radix UI, Three.js/R3F, and Motion. On the backend & data side: Python (FastAPI, Django, SQLAlchemy, Alembic), Java (Spring Boot, JPA/Hibernate, Maven), Node/Express, PostgreSQL (Supabase), MySQL, SQLite, and GitHub Actions CI (Pytest, Flake8).';
   }
 
   // 7. GITHUB & SOCIALS

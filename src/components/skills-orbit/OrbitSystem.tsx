@@ -5,7 +5,7 @@ import { GlassCard } from '../ui/GlassCard';
 import { skillsData } from '../../data/skills';
 import { SkillCategory } from '../../types/portfolio';
 import { SkillPopover } from './SkillPopover';
-import { Atom, Code, Database, FileCode2, GitBranch, Globe, Layout, Network, Palette, Server, Sparkles } from 'lucide-react';
+import { Atom, Cloud, Code, Database, FileCode2, GitBranch, Globe, Layers, Layout, Network, Palette, Server, ShieldCheck, Sparkles } from 'lucide-react';
 import { useReducedMotion } from '../../hooks/useReducedMotion';
 
 const iconMap: Record<string, React.ReactNode> = {
@@ -20,6 +20,9 @@ const iconMap: Record<string, React.ReactNode> = {
   Sparkles: <Sparkles className="w-5 h-5 text-[#4F8CFF]" />,
   GitBranch: <GitBranch className="w-5 h-5 text-purple-400" />,
   Layout: <Layout className="w-5 h-5 text-rose-400" />,
+  ShieldCheck: <ShieldCheck className="w-5 h-5 text-emerald-400" />,
+  Cloud: <Cloud className="w-5 h-5 text-sky-400" />,
+  Layers: <Layers className="w-5 h-5 text-indigo-400" />,
 };
 
 export const OrbitSystem: React.FC = () => {

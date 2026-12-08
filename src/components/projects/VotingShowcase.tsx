@@ -27,10 +27,10 @@ export const VotingShowcase: React.FC = () => {
           className="lg:col-span-6 space-y-6 order-1 lg:order-2"
         >
           <div className="flex items-center gap-3">
-            <Badge variant="accent">Zero-Trust Architecture</Badge>
+            <Badge variant="accent">Django + Biometrics</Badge>
             <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 text-xs font-mono font-bold">
               <ShieldCheck className="w-3.5 h-3.5" />
-              <span>100% Cryptographically Verified</span>
+              <span>Iris Verified &amp; PDF Audited</span>
             </div>
           </div>
 
@@ -43,21 +43,21 @@ export const VotingShowcase: React.FC = () => {
           <div className="p-4 rounded-xl bg-white/90 dark:bg-black/40 border border-emerald-500/20 shadow-xs space-y-3 font-mono text-xs text-slate-600 dark:text-[#8A8A8E]">
             <span className="text-slate-900 dark:text-[#F5F5F7] font-semibold text-xs flex items-center gap-2">
               <Network className="w-4 h-4 text-emerald-500 dark:text-emerald-400" />
-              3-Step Authentication Flow Pipeline
+              3-Step Voter &amp; Election Pipeline
             </span>
 
             <div className="grid grid-cols-3 gap-2 text-center pt-2">
               <div className="p-2.5 rounded bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300">
-                <span className="block font-bold text-slate-900 dark:text-white text-[11px]">1. Client Auth</span>
-                <span className="text-[9px] opacity-80">RSA Keypair</span>
+                <span className="block font-bold text-slate-900 dark:text-white text-[11px]">1. Voter Auth</span>
+                <span className="text-[9px] opacity-80">Django + Email</span>
               </div>
               <div className="p-2.5 rounded bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300">
-                <span className="block font-bold text-slate-900 dark:text-white text-[11px]">2. Biometric</span>
-                <span className="text-[9px] opacity-80">WebAuthn API</span>
+                <span className="block font-bold text-slate-900 dark:text-white text-[11px]">2. Iris Check</span>
+                <span className="text-[9px] opacity-80">Pillow Processing</span>
               </div>
               <div className="p-2.5 rounded bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300">
-                <span className="block font-bold text-slate-900 dark:text-white text-[11px]">3. Ledger Sync</span>
-                <span className="text-[9px] opacity-80">Merkle Tree</span>
+                <span className="block font-bold text-slate-900 dark:text-white text-[11px]">3. Tally &amp; PDF</span>
+                <span className="text-[9px] opacity-80">Chart.js + xhtml2pdf</span>
               </div>
             </div>
           </div>

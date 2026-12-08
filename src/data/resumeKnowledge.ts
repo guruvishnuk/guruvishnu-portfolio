@@ -56,50 +56,78 @@ export const RESUME_DATA = {
   ],
   projects: [
     {
+      name: "CodeLab",
+      subtitle: "Interactive Coding Platform & Python Playground",
+      tech: ["Next.js 14", "TypeScript", "Tailwind CSS", "NextAuth v5", "CodeMirror", "Three.js", "FastAPI", "SQLAlchemy 2", "Alembic", "PostgreSQL (Supabase)", "Pytest", "GitHub Actions"],
+      demoUrl: "https://codelab-amber.vercel.app",
+      githubUrl: "https://github.com/guruvishnuk/codelab",
+      details: [
+        "Built a full-stack learning platform with Next.js 14 App Router, CodeMirror Python editor, curated concept notes, automated test evaluation, submission history/diffing, and `.py` export.",
+        "Implemented Google & GitHub OAuth 2.0 via NextAuth v5 + Jose JWT and a FastAPI + SQLAlchemy 2 + Alembic backend connected to Supabase PostgreSQL (hosted on Render).",
+        "Configured GitHub Actions CI running Flake8, Pytest, and TypeScript checks on pull requests and pushes."
+      ]
+    },
+    {
+      name: "ShreevaFashions (Saree Application)",
+      subtitle: "Full-Stack Storefront, WhatsApp Lead Capture & Admin Portal",
+      tech: ["React 19", "TypeScript", "Vite", "React Router v7", "Tailwind CSS v4", "FastAPI", "Pydantic", "SQLite"],
+      githubUrl: "https://github.com/guruvishnuk/Saree-Application",
+      details: [
+        "Built a storefront (`/`, `/collection`, `/saree/:id`) with category, price, color, and keyword filtering, image zoom lightbox, view/like tracking, and prefilled WhatsApp inquiry modals.",
+        "Engineered a FastAPI + SQLite backend with Pydantic schemas, multi-image file uploads, and an `/admin` portal for catalog CRUD, stock toggles, and lead status updates."
+      ]
+    },
+    {
+      name: "Employee Management System (EMS)",
+      subtitle: "Spring Boot REST API + React 19 & TypeScript Directory",
+      tech: ["Java", "Spring Boot", "Spring Data JPA", "Hibernate", "MySQL", "Lombok", "Maven", "React 19", "TypeScript", "Tailwind CSS v4", "shadcn/ui"],
+      githubUrl: "https://github.com/guruvishnuk/EMS",
+      details: [
+        "Implemented a Spring Boot REST API (`/api/employees`) with layered Controller, Service, DTO/Mapper, JPA Repository, and MySQL persistence.",
+        "Built a React 19 + TypeScript + shadcn/ui frontend with employee search/filter, add/edit/delete workflows, Sonner toasts, and Vite `/api` dev proxy."
+      ]
+    },
+    {
       name: "Interactive Developer Portfolio",
       subtitle: "3D-Enhanced Personal Web Application",
-      tech: ["React", "TypeScript", "Vite", "Three.js", "React Three Fiber", "Recharts", "GSAP", "Motion", "Lenis", "Tailwind CSS v4", "React Hook Form", "Zod"],
-      demoUrl: "https://guruvishnuk.dev",
+      tech: ["React 19", "TypeScript", "Vite", "Three.js", "Motion", "GSAP", "Lenis", "Tailwind CSS v4", "React Hook Form", "Zod", "Express 5", "Nodemailer"],
+      demoUrl: "https://guruvishnu-portfolio.vercel.app",
       githubUrl: "https://github.com/guruvishnuk/guruvishnu-portfolio",
       details: [
-        "Engineered an interactive, 3D-enhanced personal portfolio using React, TypeScript, and Vite, featuring a CLI-style terminal interface, a WebGL-based skills visualization built with Three.js and React Three Fiber, and live GitHub integration.",
-        "Developed an AI-powered conversational resume assistant that interprets recruiter queries and responds with relevant experience, skills, and project information using natural language intent recognition.",
-        "Designed an interactive experience roadmap and a performance metrics dashboard using Recharts to visually communicate engineering impact and career progression.",
-        "Implemented smooth scrolling and motion design using GSAP, Motion, and Lenis, and integrated the GitHub REST API for live repository and activity data.",
-        "Styled the application with Tailwind CSS v4 and built a component playground demonstrating reusable UI patterns; contact workflow includes schema-based form validation via React Hook Form and Zod, with Nodemailer SMTP email integration."
+        "Engineered an interactive portfolio with React 19, TypeScript, Vite manual chunk splitting, Light/Dark theme support, Live Resume PDF export, and live GitHub & Dev.to API hooks with sessionStorage caching.",
+        "Built a client-friendly project inquiry workflow validated with React Hook Form + Zod and delivered via Express / Vercel serverless Nodemailer SMTP."
       ]
     },
     {
       name: "Fresh-Bites",
-      subtitle: "Recipe & E-Commerce Web Application",
-      tech: ["HTML5", "CSS3", "JavaScript", "React", "TypeScript", "Tailwind CSS", "PHP", "MySQL", "Vercel"],
+      subtitle: "Recipe & Ingredient-Kit Web Application",
+      tech: ["React 18", "TypeScript", "Vite", "React Router v6", "Tailwind CSS v4", "Framer Motion", "Three.js / R3F", "Radix UI", "Vercel"],
       demoUrl: "https://fresh-bites-foodrecipe.vercel.app",
       githubUrl: "https://github.com/guruvishnuk/FreshBites_Foodrecipe",
       details: [
-        "Built a responsive, multi-page web application using HTML5, CSS3, and JavaScript with mobile-first design and consistent cross-browser rendering.",
-        "Implemented a shopping cart with localStorage, category-based product filtering, and an admin dashboard for order management; PHP + MySQL backend via XAMPP following MVC architecture.",
-        "Deployed on Vercel; improved page load performance through asset compression and lazy loading."
+        "Built a responsive food recipe and ingredient-kit ordering web app using React 18, TypeScript, Vite, Tailwind CSS v4, Framer Motion, and Three.js/R3F.",
+        "Implemented dish exploration, ingredient views, and mobile-first navigation deployed on Vercel."
       ]
     },
     {
       name: "Secure E-Voting System",
-      subtitle: "Iris Recognition Based Authentication",
-      tech: ["React", "TypeScript", "AES Encryption", "Biometrics", "Node.js", "Express", "Python"],
-      githubUrl: "https://github.com/guruvishnuk/secure-evoting",
+      subtitle: "Django & Iris Recognition Election Platform",
+      tech: ["Python", "Django 4.2", "Pillow", "xhtml2pdf", "Tailwind CSS", "Chart.js", "SQLite / PostgreSQL"],
+      githubUrl: "https://github.com/guruvishnuk/Secure-e-voting-system-using-iris-recognization",
       details: [
-        "Built a biometric-secured e-voting platform using iris recognition, preventing duplicate voting across the test voter base.",
-        "Implemented AES encryption and a privacy-first security model protecting voter records throughout the voting lifecycle."
+        "Built a Django 4.2 e-voting platform using Pillow for iris biometric verification, custom middleware/email backend, and Chart.js tallying.",
+        "Implemented admin election controls and downloadable PDF result reports via xhtml2pdf."
       ]
     }
   ],
   skills: {
-    frontend: ["React.js (Hooks, Functional Components, Context API, useMemo, useCallback, useRef)", "Next.js (Fundamentals, File-based Routing, SSR, SSG)", "JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3", "Bootstrap", "Tailwind CSS", "Responsive Design (Flexbox, Grid, Media Queries)", "Mobile-First Design", "Performance Optimization", "Lazy Loading", "Code Splitting"],
-    animation: ["Three.js", "React Three Fiber", "React Three Drei", "GSAP", "Motion", "Lenis (Smooth Scroll)"],
-    buildAndForms: ["Vite", "React Hook Form", "Zod (Schema Validation)", "Recharts (Data Visualization)"],
-    cms: ["WordPress Core", "Theme Development", "Theme Customization", "Plugin Integration", "Custom CSS", "ACF (Advanced Custom Fields)"],
-    api: ["RESTful API Integration", "GitHub REST API", "Axios", "Fetch API", "Postman", "Debounced Search", "Async/Await", "Error Handling", "Loading State Management"],
-    backend: ["Java (Core Java, Java 8, Stream API)", "Spring Boot (MVC)", "Python", "MySQL", "PostgreSQL", "PHP"],
-    tools: ["Git & GitHub", "VS Code", "Chrome DevTools", "Postman", "Agile/Scrum", "Component-Driven Development", "Clean Code", "DRY Principles", "Cross-Browser Compatibility", "WCAG Accessibility", "Debugging & Troubleshooting"]
+    frontend: ["React.js (18/19, Hooks, Context API, useMemo, useCallback, useRef)", "Next.js (14/16, App Router, SSR, SSG, NextAuth v5 OAuth)", "React Router (v6/v7)", "JavaScript (ES6+)", "TypeScript", "HTML5", "CSS3", "Tailwind CSS (v3/v4)", "shadcn/ui & Radix UI", "Responsive Design (Flexbox, Grid, Media Queries)", "Performance Optimization & Lazy Loading"],
+    animation: ["Three.js", "React Three Fiber", "React Three Drei", "GSAP", "Motion / Framer Motion", "Lenis (Smooth Scroll)", "CodeMirror"],
+    buildAndForms: ["Vite (5/6/8)", "React Hook Form", "Zod (Schema Validation)", "Recharts & Chart.js", "ESLint & Oxlint"],
+    cms: ["WordPress Core", "Theme Development & Customization", "Plugin Optimization", "Custom CSS", "ACF (Advanced Custom Fields)"],
+    api: ["RESTful API Integration", "GitHub & Dev.to REST APIs", "Axios", "Fetch API", "Postman", "Debounced Search", "AbortController & Caching"],
+    backend: ["Python (FastAPI, Uvicorn, Pydantic, Django 4.2)", "SQLAlchemy 2 & Alembic", "Java (Core Java, Java 8, Spring Boot, Spring Data JPA, Hibernate, Lombok, Maven)", "Node.js & Express 5 (Nodemailer SMTP)", "PostgreSQL (Supabase)", "MySQL", "SQLite"],
+    tools: ["Git & GitHub", "GitHub Actions CI/CD", "Pytest & Flake8", "Vercel, Render & Supabase", "Chrome DevTools", "IntelliJ IDEA & VS Code", "Agile/Scrum", "WCAG Accessibility"]
   },
   certifications: [
     {
