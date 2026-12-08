@@ -1,20 +1,33 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { PageShell } from './components/layout/PageShell';
 import { HeroSection } from './components/hero/HeroSection';
-import { LiveResumeSection } from './components/resume/LiveResumeSection';
 import { TerminalBoot } from './components/terminal/TerminalBoot';
 import { InteractiveRoadmap } from './components/roadmap/InteractiveRoadmap';
 import { PerformanceDashboard } from './components/dashboard/PerformanceDashboard';
-import { OrbitSystem } from './components/skills-orbit/OrbitSystem';
 import { ProjectShowcase } from './components/projects/ProjectShowcase';
 import { PhilosophyGrid } from './components/philosophy/PhilosophyGrid';
-import { ComponentPlayground } from './components/playground/ComponentPlayground';
-import { GithubDashboard } from './components/github/GithubDashboard';
-import { BlogSection } from './components/blog/BlogSection';
 import { TagCloud } from './components/tags/TagCloud';
 import { HireMeFlow } from './components/process/HireMeFlow';
 import { ContactControlPanel } from './components/contact/ContactControlPanel';
-import { AIChatWidget } from './components/ui/AIChatWidget';
+
+const OrbitSystem = lazy(() =>
+  import('./components/skills-orbit/OrbitSystem').then((m) => ({ default: m.OrbitSystem }))
+);
+const ComponentPlayground = lazy(() =>
+  import('./components/playground/ComponentPlayground').then((m) => ({ default: m.ComponentPlayground }))
+);
+const GithubDashboard = lazy(() =>
+  import('./components/github/GithubDashboard').then((m) => ({ default: m.GithubDashboard }))
+);
+const BlogSection = lazy(() =>
+  import('./components/blog/BlogSection').then((m) => ({ default: m.BlogSection }))
+);
+const LiveResumeSection = lazy(() =>
+  import('./components/resume/LiveResumeSection').then((m) => ({ default: m.LiveResumeSection }))
+);
+const AIChatWidget = lazy(() =>
+  import('./components/ui/AIChatWidget').then((m) => ({ default: m.AIChatWidget }))
+);
 
 export function App() {
   return (
@@ -23,19 +36,31 @@ export function App() {
       <TerminalBoot />
       <InteractiveRoadmap />
       <PerformanceDashboard />
-      <OrbitSystem />
+      <Suspense fallback={null}>
+        <OrbitSystem />
+      </Suspense>
       <ProjectShowcase />
       <PhilosophyGrid />
-      <ComponentPlayground />
-      <GithubDashboard />
-      <BlogSection />
+      <Suspense fallback={null}>
+        <ComponentPlayground />
+      </Suspense>
+      <Suspense fallback={null}>
+        <GithubDashboard />
+      </Suspense>
+      <Suspense fallback={null}>
+        <BlogSection />
+      </Suspense>
       <TagCloud />
       <HireMeFlow />
       <ContactControlPanel />
-      <LiveResumeSection />
-      
+      <Suspense fallback={null}>
+        <LiveResumeSection />
+      </Suspense>
+
       {/* Global AI Chat Widget (Acts as guide) */}
-      <AIChatWidget />
+      <Suspense fallback={null}>
+        <AIChatWidget />
+      </Suspense>
     </PageShell>
   );
 }

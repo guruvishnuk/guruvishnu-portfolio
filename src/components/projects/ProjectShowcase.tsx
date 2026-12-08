@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Badge } from '../ui/Badge';
 import { GlassCard } from '../ui/GlassCard';
@@ -8,10 +8,20 @@ import { projectsData } from '../../data/projects';
 import { ExternalLink, Github, Layers } from 'lucide-react';
 import { fadeInUp, staggerContainer } from '../../lib/motion-variants';
 
+type ProjectFilter = 'all' | 'fullstack' | 'frontend';
+
+const FULLSTACK_IDS = new Set(['codelab', 'shreeva-fashions', 'ems-fullstack']);
+
 export const ProjectShowcase: React.FC = () => {
-  const additionalProjects = projectsData.filter(
-    (p) => p.id !== 'fresh-bites' && p.id !== 'secure-voting'
-  );
+  const [filter, setFilter] = useState<ProjectFilter>('all');
+
+  const additionalProjects = projectsData
+    .filter((p) => p.id !== 'fresh-bites' && p.id !== 'secure-voting')
+    .filter((p) => {
+      if (filter === 'fullstack') return FULLSTACK_IDS.has(p.id);
+      if (filter === 'frontend') return !FULLSTACK_IDS.has(p.id);
+      return true;
+    });
 
   return (
     <section id="projects" className="py-16 relative">
@@ -39,6 +49,28 @@ export const ProjectShowcase: React.FC = () => {
             <h3 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-[#F5F5F7]">
               More Real Projects From My Repositories
             </h3>
+          </div>
+
+          <div className="flex items-center gap-2 self-start sm:self-auto">
+            {([
+              { id: 'all', label: 'All' },
+              { id: 'fullstack', label: 'Full-Stack' },
+              { id: 'frontend', label: 'Frontend & Interactive' },
+            ] as const).map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => setFilter(tab.id)}
+                data-cursor="hover"
+                className={`px-3.5 py-1.5 rounded-full text-xs font-mono transition-all cursor-pointer ${
+                  filter === tab.id
+                    ? 'bg-blue-600 dark:bg-[#4F8CFF] text-white font-semibold shadow-sm'
+                    : 'bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-600 dark:text-[#8A8A8E] hover:text-slate-900 dark:hover:text-white'
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
           </div>
         </div>
 
