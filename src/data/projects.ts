@@ -2,6 +2,36 @@ import { Project } from '../types/portfolio';
 
 export const projectsData: Project[] = [
   {
+    id: 'rag-compliance-copilot',
+    title: 'RAG Compliance Copilot',
+    subtitle: 'AI-Powered Compliance & Contract Intelligence Copilot',
+    period: '2026',
+    lighthouseScore: 96,
+    featured: true,
+    challenge:
+      'Reviewing dense compliance documents and contracts manually is slow and prone to missed clauses without verifiable source citations.',
+    approach:
+      'Built a FastAPI + PostgreSQL (`pgvector`) backend with BAAI hybrid search and cross-encoder reranking, paired with Groq RAG for page-level citation verification and a React frontend.',
+    result:
+      'Delivers grounded compliance and contract Q&A with verifiable page-level citations.',
+    techStack: [
+      'Python',
+      'FastAPI',
+      'PostgreSQL',
+      'pgvector',
+      'Groq RAG',
+      'BAAI Reranking',
+      'React',
+    ],
+    githubUrl: 'https://github.com/guruvishnuk/rag-compliance-copilot',
+    mockupType: 'codelab',
+    metrics: [
+      { label: 'Backend', value: 'FastAPI + pgvector' },
+      { label: 'Retrieval', value: 'BAAI Hybrid + Rerank' },
+      { label: 'Verification', value: 'Page-Level Citations' },
+    ],
+  },
+  {
     id: 'codelab',
     title: 'CodeLab',
     subtitle: 'Full-Stack Interactive Coding Platform & In-Browser Python Evaluator',
