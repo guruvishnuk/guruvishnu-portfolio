@@ -48,9 +48,9 @@ export const skillsData: SkillCategory[] = [
     ring: 'Backend',
     name: 'Python & FastAPI',
     iconName: 'Server',
-    description: 'FastAPI, Uvicorn, Pydantic Validation, Multipart Uploads & REST Endpoints',
+    description: 'FastAPI, Uvicorn, Pydantic Validation, Groq RAG, BAAI Reranking & REST Endpoints',
     level: 'Full-Stack Projects',
-    context: 'Built the CodeLab backend API (Render) and the ShreevaFashions catalog & admin API.',
+    context: 'Built RAG Compliance Copilot (FastAPI + pgvector), CodeLab API (Render), and ShreevaFashions API.',
   },
   {
     ring: 'Backend',
@@ -72,9 +72,9 @@ export const skillsData: SkillCategory[] = [
     ring: 'Backend',
     name: 'PostgreSQL, MySQL & SQLite',
     iconName: 'Database',
-    description: 'SQLAlchemy 2, Alembic Migrations, JPA/Hibernate, Supabase Postgres & MySQL',
+    description: 'pgvector, SQLAlchemy 2, Alembic Migrations, JPA/Hibernate, Supabase Postgres & MySQL',
     level: 'Working Knowledge',
-    context: 'PostgreSQL on Supabase (CodeLab), MySQL (EMS), and SQLite (ShreevaFashions & E-Voting).',
+    context: 'PostgreSQL + pgvector (RAG Copilot), Supabase Postgres (CodeLab), MySQL (EMS), and SQLite (ShreevaFashions).',
   },
   {
     ring: 'Backend',
