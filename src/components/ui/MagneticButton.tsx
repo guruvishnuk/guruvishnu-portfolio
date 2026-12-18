@@ -47,11 +47,11 @@ export const MagneticButton: React.FC<MagneticButtonProps> = ({
 
   const variants = {
     accent:
-      'bg-[#4F8CFF] text-white shadow-[0_0_30px_rgba(79,140,255,0.35)] hover:shadow-[0_0_40px_rgba(79,140,255,0.6)] hover:bg-[#3B78F6]',
+      'bg-[#10F5A0] text-white shadow-[0_0_30px_rgba(79,140,255,0.35)] hover:shadow-[0_0_40px_rgba(79,140,255,0.6)] hover:bg-[#3B78F6]',
     glass:
       'glass-pill text-[#F5F5F7] hover:bg-white/10 hover:text-white border border-white/15',
     outline:
-      'border border-white/20 text-[#F5F5F7] hover:border-[#4F8CFF] hover:bg-[#4F8CFF]/10',
+      'border border-white/20 text-[#F5F5F7] hover:border-[#10F5A0] hover:bg-[#10F5A0]/10',
   };
 
   const content = (

@@ -184,7 +184,7 @@ export const ContactForm: React.FC = () => {
           <h4 className="text-2xl font-bold text-[#F5F5F7] pt-1">Thanks for Reaching Out!</h4>
           <p className="text-sm text-[#8A8A8E] max-w-lg mx-auto">
             I've received your message about <strong className="text-white">"{submittedData.title}"</strong> and sent a copy to{' '}
-            <span className="text-[#4F8CFF] font-medium">{submittedData.email}</span>. I'll get back to you within 24 hours.
+            <span className="text-[#10F5A0] font-medium">{submittedData.email}</span>. I'll get back to you within 24 hours.
           </p>
         </div>
 
@@ -199,7 +199,7 @@ export const ContactForm: React.FC = () => {
           </div>
           <div className="flex justify-between">
             <span className="text-[#8A8A8E]">Expected Reply</span>
-            <span className="text-[#4F8CFF]">Within 24 Hours</span>
+            <span className="text-[#10F5A0]">Within 24 Hours</span>
           </div>
         </div>
 
@@ -209,7 +209,7 @@ export const ContactForm: React.FC = () => {
             onClick={resetInquiry}
             className="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs text-white flex items-center gap-2 transition-all cursor-pointer font-medium"
           >
-            <RotateCcw className="w-3.5 h-3.5 text-[#4F8CFF]" />
+            <RotateCcw className="w-3.5 h-3.5 text-[#10F5A0]" />
             <span>Send Another Message</span>
           </button>
         </div>
@@ -223,14 +223,14 @@ export const ContactForm: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="space-y-1.5">
           <label htmlFor="clientName" className="block text-sm text-[#F5F5F7] font-medium">
-            Your Name <span className="text-[#4F8CFF]">*</span>
+            Your Name <span className="text-[#10F5A0]">*</span>
           </label>
           <input
             id="clientName"
             {...register('clientName')}
             type="text"
             placeholder="e.g. Alex Morgan"
-            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] placeholder-[#8A8A8E]/60 text-sm focus:outline-none focus:border-[#4F8CFF] transition-colors"
+            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] placeholder-[#8A8A8E]/60 text-sm focus:outline-none focus:border-[#10F5A0] transition-colors"
           />
           {errors.clientName && (
             <p className="text-xs text-red-400 mt-1 flex items-center gap-1">
@@ -242,14 +242,14 @@ export const ContactForm: React.FC = () => {
 
         <div className="space-y-1.5">
           <label htmlFor="clientEmail" className="block text-sm text-[#F5F5F7] font-medium">
-            Your Email <span className="text-[#4F8CFF]">*</span>
+            Your Email <span className="text-[#10F5A0]">*</span>
           </label>
           <input
             id="clientEmail"
             {...register('clientEmail')}
             type="email"
             placeholder="you@example.com"
-            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] placeholder-[#8A8A8E]/60 text-sm focus:outline-none focus:border-[#4F8CFF] transition-colors"
+            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] placeholder-[#8A8A8E]/60 text-sm focus:outline-none focus:border-[#10F5A0] transition-colors"
           />
           {errors.clientEmail && (
             <p className="text-xs text-red-400 mt-1 flex items-center gap-1">
@@ -275,7 +275,7 @@ export const ContactForm: React.FC = () => {
                 onClick={() => setSelectedType(item.label)}
                 className={`px-3.5 py-2 rounded-xl border text-xs sm:text-sm transition-all flex items-center gap-2 cursor-pointer ${
                   isSelected
-                    ? 'bg-[#4F8CFF]/15 border-[#4F8CFF] text-white shadow-[0_0_15px_rgba(79,140,255,0.2)] font-medium'
+                    ? 'bg-[#10F5A0]/15 border-[#10F5A0] text-white shadow-[0_0_15px_rgba(79,140,255,0.2)] font-medium'
                     : 'bg-white/5 border-white/10 text-[#8A8A8E] hover:text-white hover:border-white/20'
                 }`}
               >
@@ -290,14 +290,14 @@ export const ContactForm: React.FC = () => {
       {/* 3. Short Project Topic */}
       <div className="space-y-1.5">
         <label htmlFor="projectTitle" className="block text-sm text-[#F5F5F7] font-medium">
-          What's your project about? <span className="text-[#4F8CFF]">*</span>
+          What's your project about? <span className="text-[#10F5A0]">*</span>
         </label>
         <input
           id="projectTitle"
           {...register('projectTitle')}
           type="text"
           placeholder="e.g. Website for my business, or an online booking page"
-          className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] placeholder-[#8A8A8E]/60 text-sm focus:outline-none focus:border-[#4F8CFF] transition-colors"
+          className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] placeholder-[#8A8A8E]/60 text-sm focus:outline-none focus:border-[#10F5A0] transition-colors"
         />
         {errors.projectTitle && (
           <p className="text-xs text-red-400 mt-1 flex items-center gap-1">
@@ -310,14 +310,14 @@ export const ContactForm: React.FC = () => {
       {/* 4. Plain-English Description */}
       <div className="space-y-1.5">
         <label htmlFor="projectDescription" className="block text-sm text-[#F5F5F7] font-medium">
-          Tell me a little more <span className="text-[#4F8CFF]">*</span>
+          Tell me a little more <span className="text-[#10F5A0]">*</span>
         </label>
         <textarea
           id="projectDescription"
           {...register('projectDescription')}
           rows={4}
           placeholder="Share your idea in your own words — what you want it to do, or any websites you like. No technical details needed!"
-          className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] placeholder-[#8A8A8E]/60 text-sm focus:outline-none focus:border-[#4F8CFF] transition-colors resize-none"
+          className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] placeholder-[#8A8A8E]/60 text-sm focus:outline-none focus:border-[#10F5A0] transition-colors resize-none"
         />
         {errors.projectDescription && (
           <p className="text-xs text-red-400 mt-1 flex items-center gap-1">
@@ -337,7 +337,7 @@ export const ContactForm: React.FC = () => {
             id="budgetRange"
             value={selectedBudget}
             onChange={(e) => setSelectedBudget(e.target.value)}
-            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] text-sm focus:outline-none focus:border-[#4F8CFF] transition-colors cursor-pointer"
+            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] text-sm focus:outline-none focus:border-[#10F5A0] transition-colors cursor-pointer"
           >
             {BUDGET_OPTIONS.map((opt) => (
               <option key={opt} value={opt} className="bg-[#0a0a0c] text-[#F5F5F7]">
@@ -355,7 +355,7 @@ export const ContactForm: React.FC = () => {
             id="timeline"
             value={selectedTimeline}
             onChange={(e) => setSelectedTimeline(e.target.value)}
-            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] text-sm focus:outline-none focus:border-[#4F8CFF] transition-colors cursor-pointer"
+            className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-[#F5F5F7] text-sm focus:outline-none focus:border-[#10F5A0] transition-colors cursor-pointer"
           >
             {TIMELINE_OPTIONS.map((opt) => (
               <option key={opt} value={opt} className="bg-[#0a0a0c] text-[#F5F5F7]">
@@ -390,7 +390,7 @@ export const ContactForm: React.FC = () => {
       {/* Friendly reassurance */}
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#8A8A8E] px-1">
         <span className="flex items-center gap-1.5">
-          <Clock className="w-3.5 h-3.5 text-[#4F8CFF]" />
+          <Clock className="w-3.5 h-3.5 text-[#10F5A0]" />
           Usually replies within 24 hours
         </span>
         <span>Or email {DESTINATION_EMAIL}</span>

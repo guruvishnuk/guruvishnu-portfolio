@@ -30,7 +30,7 @@ export const DeviceMockup: React.FC<DeviceMockupProps> = ({ type }) => {
           {/* Screen Content UI */}
           <div className="p-4 bg-[#05070E] rounded-b-xl border border-white/5 space-y-4">
             {/* Hero banner */}
-            <div className="p-4 rounded-xl bg-gradient-to-r from-orange-500/20 via-[#4F8CFF]/20 to-emerald-500/20 border border-white/10 flex items-center justify-between">
+            <div className="p-4 rounded-xl bg-gradient-to-r from-orange-500/20 via-[#10F5A0]/20 to-emerald-500/20 border border-white/10 flex items-center justify-between">
               <div>
                 <span className="text-[10px] font-mono text-orange-400 font-bold uppercase">⚡ Ultra-Fast Checkout</span>
                 <h4 className="text-sm font-bold text-white">Artisanal Organic Meals Delivered</h4>
@@ -47,7 +47,7 @@ export const DeviceMockup: React.FC<DeviceMockupProps> = ({ type }) => {
                   </div>
                   <p className="text-[10px] font-bold text-[#F5F5F7] truncate">{item}</p>
                   <div className="flex items-center justify-between">
-                    <span className="text-[9px] font-mono text-[#4F8CFF]">$14.99</span>
+                    <span className="text-[9px] font-mono text-[#10F5A0]">$14.99</span>
                     <span className="text-[8px] bg-emerald-500/20 text-emerald-400 px-1 rounded">0.7s FCP</span>
                   </div>
                 </div>

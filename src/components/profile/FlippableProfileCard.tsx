@@ -33,11 +33,11 @@ export const FlippableProfileCard: React.FC<FlippableProfileCardProps> = ({ clas
       <div className="flex items-center gap-3">
         <button
           onClick={toggleFlip}
-          className="glass-pill px-4 py-1.5 flex items-center gap-2 text-xs font-mono text-[#F5F5F7] hover:text-[#4F8CFF] border border-white/10 hover:border-[#4F8CFF]/50 transition-all shadow-lg cursor-pointer group"
+          className="glass-pill px-4 py-1.5 flex items-center gap-2 text-xs font-mono text-[#F5F5F7] hover:text-[#10F5A0] border border-white/10 hover:border-[#10F5A0]/50 transition-all shadow-lg cursor-pointer group"
           data-cursor="hover"
           title="Click to flip card"
         >
-          <RotateCw className={`w-3.5 h-3.5 text-[#4F8CFF] transition-transform duration-500 ${isFlipped ? 'rotate-180' : 'group-hover:rotate-180'}`} />
+          <RotateCw className={`w-3.5 h-3.5 text-[#10F5A0] transition-transform duration-500 ${isFlipped ? 'rotate-180' : 'group-hover:rotate-180'}`} />
           <span>{isFlipped ? 'Show Profile Photo' : 'Flip for QR Code'}</span>
           <Sparkles className="w-3 h-3 text-amber-400" />
         </button>
@@ -56,7 +56,7 @@ export const FlippableProfileCard: React.FC<FlippableProfileCardProps> = ({ clas
           {/* ==================== FRONT SIDE: PROFILE PHOTO ==================== */}
           <div className="absolute inset-0 w-full h-full rounded-3xl [backface-visibility:hidden] bg-[#0a0a0c]/90 border border-white/15 p-5 flex flex-col justify-between overflow-hidden shadow-[0_0_50px_rgba(79,140,255,0.15)]">
             {/* Background Ambient Glow */}
-            <div className="absolute -top-12 -right-12 w-40 h-40 bg-[#4F8CFF]/20 rounded-full blur-2xl pointer-events-none" />
+            <div className="absolute -top-12 -right-12 w-40 h-40 bg-[#10F5A0]/20 rounded-full blur-2xl pointer-events-none" />
             <div className="absolute -bottom-12 -left-12 w-40 h-40 bg-purple-500/10 rounded-full blur-2xl pointer-events-none" />
 
             {/* Header Badge */}
@@ -66,14 +66,14 @@ export const FlippableProfileCard: React.FC<FlippableProfileCardProps> = ({ clas
                 AVAILABLE FOR HIRE
               </span>
               <span className="text-[#8A8A8E] flex items-center gap-1">
-                <QrCode className="w-3.5 h-3.5 text-[#4F8CFF]" />
+                <QrCode className="w-3.5 h-3.5 text-[#10F5A0]" />
                 FLIP
               </span>
             </div>
 
             {/* Profile Photo Circle Container */}
             <div className="relative my-auto flex justify-center z-10">
-              <div className="relative p-1.5 rounded-full bg-gradient-to-tr from-[#4F8CFF] via-purple-500 to-emerald-400 shadow-xl group-hover:scale-105 transition-transform duration-500">
+              <div className="relative p-1.5 rounded-full bg-gradient-to-tr from-[#10F5A0] via-purple-500 to-emerald-400 shadow-xl group-hover:scale-105 transition-transform duration-500">
                 <div className="w-40 h-40 rounded-full overflow-hidden border-2 border-[#0a0a0c] bg-black">
                   <img
                     src="/profile-photo.jpg"
@@ -88,24 +88,24 @@ export const FlippableProfileCard: React.FC<FlippableProfileCardProps> = ({ clas
             <div className="text-center z-10 space-y-1">
               <h3 className="text-lg font-bold text-white tracking-tight flex items-center justify-center gap-1.5">
                 <span>Guruvishnu Kajagar</span>
-                <UserCheck className="w-4 h-4 text-[#4F8CFF]" />
+                <UserCheck className="w-4 h-4 text-[#10F5A0]" />
               </h3>
               <p className="text-xs font-mono text-[#8A8A8E]">Frontend Engineer · React / TS</p>
-              <p className="text-[10px] font-mono text-[#4F8CFF]/80 pt-1">
+              <p className="text-[10px] font-mono text-[#10F5A0]/80 pt-1">
                 Hover or tap switch to scan QR
               </p>
             </div>
           </div>
 
           {/* ==================== BACK SIDE: QR CODE & QUICK CONNECT ==================== */}
-          <div className="absolute inset-0 w-full h-full rounded-3xl [backface-visibility:hidden] [transform:rotateY(180deg)] bg-[#0c0c10]/95 border border-[#4F8CFF]/40 p-5 flex flex-col justify-between overflow-hidden shadow-[0_0_50px_rgba(79,140,255,0.2)] text-center">
+          <div className="absolute inset-0 w-full h-full rounded-3xl [backface-visibility:hidden] [transform:rotateY(180deg)] bg-[#0c0c10]/95 border border-[#10F5A0]/40 p-5 flex flex-col justify-between overflow-hidden shadow-[0_0_50px_rgba(79,140,255,0.2)] text-center">
             {/* Background Ambient Glow */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-[#4F8CFF]/15 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-[#10F5A0]/15 rounded-full blur-3xl pointer-events-none" />
 
             {/* Back Header */}
             <div className="flex items-center justify-between z-10 font-mono text-[11px]">
               <span className="text-xs font-bold text-white flex items-center gap-1.5">
-                <QrCode className="w-4 h-4 text-[#4F8CFF]" />
+                <QrCode className="w-4 h-4 text-[#10F5A0]" />
                 SCAN TO CONNECT
               </span>
               <span className="text-xs text-[#8A8A8E]">@guruvishnuk</span>
@@ -113,7 +113,7 @@ export const FlippableProfileCard: React.FC<FlippableProfileCardProps> = ({ clas
 
             {/* QR Code Container */}
             <div className="my-auto flex flex-col items-center justify-center z-10 space-y-3">
-              <div className="p-3 bg-white rounded-2xl shadow-2xl border-2 border-[#4F8CFF]/30 transition-transform duration-300 hover:scale-105">
+              <div className="p-3 bg-white rounded-2xl shadow-2xl border-2 border-[#10F5A0]/30 transition-transform duration-300 hover:scale-105">
                 <img
                   src={qrCodeDataUri}
                   alt="QR Code to Guruvishnu Portfolio & GitHub"
@@ -139,7 +139,7 @@ export const FlippableProfileCard: React.FC<FlippableProfileCardProps> = ({ clas
                   </>
                 ) : (
                   <>
-                    <ExternalLink className="w-3.5 h-3.5 text-[#4F8CFF]" />
+                    <ExternalLink className="w-3.5 h-3.5 text-[#10F5A0]" />
                     <span>Copy GitHub Link</span>
                   </>
                 )}
@@ -151,7 +151,7 @@ export const FlippableProfileCard: React.FC<FlippableProfileCardProps> = ({ clas
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={(e) => e.stopPropagation()}
-                  className="p-2 rounded-lg bg-white/5 border border-white/10 hover:border-[#4F8CFF] text-[#8A8A8E] hover:text-white transition-colors"
+                  className="p-2 rounded-lg bg-white/5 border border-white/10 hover:border-[#10F5A0] text-[#8A8A8E] hover:text-white transition-colors"
                   title="GitHub"
                 >
                   <Github className="w-3.5 h-3.5" />
@@ -159,7 +159,7 @@ export const FlippableProfileCard: React.FC<FlippableProfileCardProps> = ({ clas
                 <a
                   href="mailto:guruvishnu1927@gmail.com"
                   onClick={(e) => e.stopPropagation()}
-                  className="p-2 rounded-lg bg-white/5 border border-white/10 hover:border-[#4F8CFF] text-[#8A8A8E] hover:text-white transition-colors"
+                  className="p-2 rounded-lg bg-white/5 border border-white/10 hover:border-[#10F5A0] text-[#8A8A8E] hover:text-white transition-colors"
                   title="Email"
                 >
                   <Mail className="w-3.5 h-3.5" />

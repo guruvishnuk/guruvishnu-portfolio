@@ -23,7 +23,7 @@ export const PerformanceDashboard: React.FC = () => {
   return (
     <section id="dashboard" className="py-24 px-6 max-w-7xl mx-auto relative">
       {/* Background glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-[#4F8CFF]/5 rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-[#10F5A0]/5 rounded-full blur-[150px] pointer-events-none" />
 
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
@@ -63,17 +63,17 @@ export const PerformanceDashboard: React.FC = () => {
               <GlassCard
                 glow
                 className={`relative flex flex-col justify-between p-6 group transition-colors ${
-                  isExpanded ? 'border-[#4F8CFF]/50' : ''
+                  isExpanded ? 'border-[#10F5A0]/50' : ''
                 }`}
               >
                 <div>
                   {/* Project & Icon row */}
                   <div className="flex items-center justify-between gap-2 mb-3">
-                    <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-[#4F8CFF] font-medium">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-mono text-[#10F5A0] font-medium">
                       <FolderGit2 className="w-3.5 h-3.5 shrink-0" />
                       {metric.project}
                     </span>
-                    <div className="p-2 rounded-lg bg-white/5 border border-white/10 text-[#4F8CFF] group-hover:bg-[#4F8CFF] group-hover:text-white transition-colors shrink-0">
+                    <div className="p-2 rounded-lg bg-white/5 border border-white/10 text-[#10F5A0] group-hover:bg-[#10F5A0] group-hover:text-white transition-colors shrink-0">
                       <Zap className="w-4 h-4" />
                     </div>
                   </div>
@@ -118,14 +118,14 @@ export const PerformanceDashboard: React.FC = () => {
 
                         {/* How I implemented it */}
                         <div className="space-y-1.5 pt-1 border-t border-white/10">
-                          <div className="flex items-center gap-1.5 font-mono font-semibold text-[#4F8CFF] uppercase text-[11px]">
+                          <div className="flex items-center gap-1.5 font-mono font-semibold text-[#10F5A0] uppercase text-[11px]">
                             <Wrench className="w-3.5 h-3.5 shrink-0" />
                             <span>How I Implemented It</span>
                           </div>
                           <ul className="space-y-1.5 text-[#D1D5DB] leading-relaxed">
                             {metric.implementation.steps.map((step, sIdx) => (
                               <li key={sIdx} className="flex items-start gap-2">
-                                <span className="text-[#4F8CFF] font-mono font-bold mt-0.5">
+                                <span className="text-[#10F5A0] font-mono font-bold mt-0.5">
                                   {sIdx + 1}.
                                 </span>
                                 <span>{step}</span>
@@ -150,7 +150,7 @@ export const PerformanceDashboard: React.FC = () => {
                           {metric.implementation.techUsed.map((tech) => (
                             <span
                               key={tech}
-                              className="px-2 py-0.5 rounded-md bg-[#4F8CFF]/15 border border-[#4F8CFF]/30 text-[10px] font-mono text-[#93C5FD]"
+                              className="px-2 py-0.5 rounded-md bg-[#10F5A0]/15 border border-[#10F5A0]/30 text-[10px] font-mono text-[#93C5FD]"
                             >
                               {tech}
                             </span>
@@ -169,8 +169,8 @@ export const PerformanceDashboard: React.FC = () => {
                   data-cursor="hover"
                   className={`relative z-10 w-full py-2.5 px-3.5 rounded-xl border text-xs font-mono font-semibold flex items-center justify-between transition-all cursor-pointer ${
                     isExpanded
-                      ? 'bg-[#4F8CFF]/15 border-[#4F8CFF]/50 text-white'
-                      : 'bg-white/5 border-white/10 text-[#F5F5F7] hover:border-[#4F8CFF]/50 hover:text-[#4F8CFF]'
+                      ? 'bg-[#10F5A0]/15 border-[#10F5A0]/50 text-white'
+                      : 'bg-white/5 border-white/10 text-[#F5F5F7] hover:border-[#10F5A0]/50 hover:text-[#10F5A0]'
                   }`}
                 >
                   <span>

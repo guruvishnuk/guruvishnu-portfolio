@@ -3,31 +3,31 @@ import { Project } from '../types/portfolio';
 export const projectsData: Project[] = [
   {
     id: 'rag-compliance-copilot',
-    title: 'RAG Compliance Copilot',
-    subtitle: 'AI-Powered Compliance & Contract Intelligence Copilot',
+    title: 'Compliance & Contract Intelligence Copilot',
+    subtitle: 'Full-Stack RAG Application with Hybrid Retrieval & Page-Level Citations',
     period: '2026',
-    lighthouseScore: 96,
+    lighthouseScore: 98,
     featured: true,
     challenge:
-      'Reviewing dense compliance documents and contracts manually is slow and prone to missed clauses without verifiable source citations.',
+      'Reviewing dense business documents and contracts manually is slow and prone to missed clauses without verifiable source citations.',
     approach:
-      'Built a FastAPI + PostgreSQL (`pgvector`) backend with BAAI hybrid search and cross-encoder reranking, paired with Groq RAG for page-level citation verification and a React frontend.',
+      'Implemented PDF/DOCX ingestion, page-aware text extraction, chunking, and 384-dimensional BAAI sentence-transformer embeddings stored in PostgreSQL with pgvector. Built hybrid retrieval combining semantic vector search and keyword matching with Reciprocal Rank Fusion (RRF), followed by cross-encoder reranking and a Groq-hosted LLM.',
     result:
-      'Delivers grounded compliance and contract Q&A with verifiable page-level citations.',
+      'Delivers context-grounded Q&A with page-level source citations, citation verification, chunk previews, reprocessing, and conversation history.',
     techStack: [
       'Python',
       'FastAPI',
+      'React',
       'PostgreSQL',
       'pgvector',
-      'Groq RAG',
-      'BAAI Reranking',
-      'React',
+      'Groq',
+      'Sentence-Transformers',
     ],
     githubUrl: 'https://github.com/guruvishnuk/rag-compliance-copilot',
     mockupType: 'codelab',
     metrics: [
-      { label: 'Backend', value: 'FastAPI + pgvector' },
-      { label: 'Retrieval', value: 'BAAI Hybrid + Rerank' },
+      { label: 'Embeddings', value: '384-dim BAAI + pgvector' },
+      { label: 'Retrieval', value: 'Hybrid RRF + Reranking' },
       { label: 'Verification', value: 'Page-Level Citations' },
     ],
   },

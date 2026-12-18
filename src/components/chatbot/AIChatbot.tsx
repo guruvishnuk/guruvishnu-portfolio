@@ -100,7 +100,7 @@ const renderMarkdown = (text: string) => {
     if (line.trim().startsWith('•') || line.trim().startsWith('-')) {
       return (
         <div key={i} className="flex items-start gap-2 py-0.5">
-          <span className="text-[#4F8CFF] mt-0.5 shrink-0">•</span>
+          <span className="text-[#10F5A0] mt-0.5 shrink-0">•</span>
           <span>{parts}</span>
         </div>
       );
@@ -216,13 +216,13 @@ export const AIChatbot: React.FC = () => {
             exit={{ scale: 0, opacity: 0 }}
             transition={{ type: 'spring', stiffness: 260, damping: 20 }}
             onClick={() => setIsOpen(true)}
-            className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#4F8CFF] text-white shadow-[0_0_30px_rgba(79,140,255,0.4)] flex items-center justify-center hover:scale-110 hover:shadow-[0_0_40px_rgba(79,140,255,0.6)] transition-all cursor-pointer group"
+            className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#10F5A0] text-white shadow-[0_0_30px_rgba(79,140,255,0.4)] flex items-center justify-center hover:scale-110 hover:shadow-[0_0_40px_rgba(79,140,255,0.6)] transition-all cursor-pointer group"
             data-cursor="hover"
             aria-label="Open AI Chatbot"
           >
             <MessageCircle className="w-6 h-6 group-hover:scale-110 transition-transform" />
             {/* Pulsing ring */}
-            <span className="absolute inset-0 rounded-full border-2 border-[#4F8CFF] animate-ping opacity-30 pointer-events-none" />
+            <span className="absolute inset-0 rounded-full border-2 border-[#10F5A0] animate-ping opacity-30 pointer-events-none" />
           </motion.button>
         )}
       </AnimatePresence>
@@ -249,7 +249,7 @@ export const AIChatbot: React.FC = () => {
             <div className="flex items-center justify-between px-5 py-3.5 border-b border-white/10 bg-white/[0.02] shrink-0">
               <div className="flex items-center gap-3">
                 <div className="relative">
-                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#4F8CFF] to-purple-500 flex items-center justify-center shadow-lg">
+                  <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#10F5A0] to-purple-500 flex items-center justify-center shadow-lg">
                     <Bot className="w-5 h-5 text-white" />
                   </div>
                   <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-emerald-400 border-2 border-[#0a0a0c]" />
@@ -309,12 +309,12 @@ export const AIChatbot: React.FC = () => {
                   <div
                     className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 mt-0.5 ${
                       msg.role === 'assistant'
-                        ? 'bg-gradient-to-br from-[#4F8CFF]/20 to-purple-500/20 border border-[#4F8CFF]/30'
+                        ? 'bg-gradient-to-br from-[#10F5A0]/20 to-purple-500/20 border border-[#10F5A0]/30'
                         : 'bg-white/10 border border-white/15'
                     }`}
                   >
                     {msg.role === 'assistant' ? (
-                      <Bot className="w-3.5 h-3.5 text-[#4F8CFF]" />
+                      <Bot className="w-3.5 h-3.5 text-[#10F5A0]" />
                     ) : (
                       <User className="w-3.5 h-3.5 text-[#F5F5F7]" />
                     )}
@@ -326,7 +326,7 @@ export const AIChatbot: React.FC = () => {
                       className={`px-4 py-3 rounded-2xl text-[13px] leading-relaxed font-sans ${
                         msg.role === 'assistant'
                           ? 'bg-white/[0.04] border border-white/8 text-[#d1d1d6] rounded-tl-md'
-                          : 'bg-[#4F8CFF] text-white rounded-tr-md'
+                          : 'bg-[#10F5A0] text-white rounded-tr-md'
                       }`}
                     >
                       {msg.role === 'assistant' ? renderMarkdown(msg.content) : msg.content}
@@ -365,14 +365,14 @@ export const AIChatbot: React.FC = () => {
                   animate={{ opacity: 1, y: 0 }}
                   className="flex gap-2.5"
                 >
-                  <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#4F8CFF]/20 to-purple-500/20 border border-[#4F8CFF]/30 flex items-center justify-center shrink-0">
-                    <Bot className="w-3.5 h-3.5 text-[#4F8CFF]" />
+                  <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#10F5A0]/20 to-purple-500/20 border border-[#10F5A0]/30 flex items-center justify-center shrink-0">
+                    <Bot className="w-3.5 h-3.5 text-[#10F5A0]" />
                   </div>
                   <div className="px-4 py-3 rounded-2xl rounded-tl-md bg-white/[0.04] border border-white/8">
                     <div className="flex items-center gap-1.5">
-                      <span className="w-2 h-2 rounded-full bg-[#4F8CFF] animate-bounce [animation-delay:0ms]" />
-                      <span className="w-2 h-2 rounded-full bg-[#4F8CFF] animate-bounce [animation-delay:150ms]" />
-                      <span className="w-2 h-2 rounded-full bg-[#4F8CFF] animate-bounce [animation-delay:300ms]" />
+                      <span className="w-2 h-2 rounded-full bg-[#10F5A0] animate-bounce [animation-delay:0ms]" />
+                      <span className="w-2 h-2 rounded-full bg-[#10F5A0] animate-bounce [animation-delay:150ms]" />
+                      <span className="w-2 h-2 rounded-full bg-[#10F5A0] animate-bounce [animation-delay:300ms]" />
                     </div>
                   </div>
                 </motion.div>
@@ -403,7 +403,7 @@ export const AIChatbot: React.FC = () => {
                   <button
                     key={qp.label}
                     onClick={() => handleSend(qp.prompt)}
-                    className="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-[#d1d1d6] hover:border-[#4F8CFF]/50 hover:text-white hover:bg-[#4F8CFF]/10 transition-all active:scale-95"
+                    className="px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-[#d1d1d6] hover:border-[#10F5A0]/50 hover:text-white hover:bg-[#10F5A0]/10 transition-all active:scale-95"
                   >
                     {qp.label}
                   </button>
@@ -426,13 +426,13 @@ export const AIChatbot: React.FC = () => {
                     }
                   }}
                   placeholder="Ask me about Guruvishnu..."
-                  className="flex-1 bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white placeholder-[#8A8A8E]/60 focus:outline-none focus:border-[#4F8CFF]/60 transition-colors font-sans"
+                  className="flex-1 bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white placeholder-[#8A8A8E]/60 focus:outline-none focus:border-[#10F5A0]/60 transition-colors font-sans"
                   disabled={isTyping}
                 />
                 <button
                   onClick={() => handleSend()}
                   disabled={!input.trim() || isTyping}
-                  className="w-10 h-10 rounded-xl bg-[#4F8CFF] text-white flex items-center justify-center hover:bg-[#3b72e0] disabled:opacity-30 disabled:cursor-not-allowed transition-all active:scale-95 shrink-0"
+                  className="w-10 h-10 rounded-xl bg-[#10F5A0] text-white flex items-center justify-center hover:bg-[#3b72e0] disabled:opacity-30 disabled:cursor-not-allowed transition-all active:scale-95 shrink-0"
                 >
                   <Send className="w-4 h-4" />
                 </button>

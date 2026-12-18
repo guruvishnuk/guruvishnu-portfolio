@@ -90,7 +90,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({ repo, onClos
               <div className="hidden sm:flex items-center gap-2 text-xs font-mono text-white/60 pl-2 border-l border-white/10">
                 <span className="font-semibold text-white/90">{repo.name}</span>
                 <span className="text-white/30">•</span>
-                <span className="text-[#4F8CFF] font-medium">Live Preview</span>
+                <span className="text-[#10F5A0] font-medium">Live Preview</span>
               </div>
             </div>
 
@@ -108,7 +108,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({ repo, onClos
                   onClick={() => setDevice('desktop')}
                   className={`p-1.5 rounded-md text-xs font-medium transition-colors ${
                     device === 'desktop'
-                      ? 'bg-[#4F8CFF] text-white'
+                      ? 'bg-[#10F5A0] text-white'
                       : 'text-white/50 hover:text-white hover:bg-white/5'
                   }`}
                   title="Desktop View"
@@ -119,7 +119,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({ repo, onClos
                   onClick={() => setDevice('tablet')}
                   className={`p-1.5 rounded-md text-xs font-medium transition-colors ${
                     device === 'tablet'
-                      ? 'bg-[#4F8CFF] text-white'
+                      ? 'bg-[#10F5A0] text-white'
                       : 'text-white/50 hover:text-white hover:bg-white/5'
                   }`}
                   title="Tablet View (768px)"
@@ -130,7 +130,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({ repo, onClos
                   onClick={() => setDevice('mobile')}
                   className={`p-1.5 rounded-md text-xs font-medium transition-colors ${
                     device === 'mobile'
-                      ? 'bg-[#4F8CFF] text-white'
+                      ? 'bg-[#10F5A0] text-white'
                       : 'text-white/50 hover:text-white hover:bg-white/5'
                   }`}
                   title="Mobile View (375px)"
@@ -152,7 +152,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({ repo, onClos
                 href={repo.homepage}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#4F8CFF]/20 hover:bg-[#4F8CFF]/30 text-[#4F8CFF] border border-[#4F8CFF]/40 text-xs font-semibold transition-colors"
+                className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#10F5A0]/20 hover:bg-[#10F5A0]/30 text-[#10F5A0] border border-[#10F5A0]/40 text-xs font-semibold transition-colors"
                 title="Open in new tab"
               >
                 <span className="hidden sm:inline">Launch Live</span>
@@ -181,7 +181,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({ repo, onClos
           <div className="relative flex-1 bg-[#050507] overflow-hidden flex items-center justify-center">
             {isLoading && (
               <div className="absolute inset-0 z-10 flex flex-col items-center justify-center bg-[#0d0e12]/90 backdrop-blur-sm gap-3">
-                <Loader2 className="w-8 h-8 text-[#4F8CFF] animate-spin" />
+                <Loader2 className="w-8 h-8 text-[#10F5A0] animate-spin" />
                 <div className="text-sm text-white/70 font-medium">Connecting to Live Demo...</div>
                 <div className="text-xs text-white/40 font-mono">{repo.homepage}</div>
               </div>
@@ -200,7 +200,7 @@ export const LivePreviewModal: React.FC<LivePreviewModalProps> = ({ repo, onClos
           {/* Bottom Bar Details */}
           <div className="px-4 py-2 bg-[#14161d] border-t border-white/10 flex items-center justify-between text-xs text-white/60">
             <div className="flex items-center gap-2 truncate">
-              <Globe className="w-3.5 h-3.5 text-[#4F8CFF]" />
+              <Globe className="w-3.5 h-3.5 text-[#10F5A0]" />
               <span className="truncate">{repo.description}</span>
             </div>
             <div className="flex items-center gap-3 shrink-0 ml-4">

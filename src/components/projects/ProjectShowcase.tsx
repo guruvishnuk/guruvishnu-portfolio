@@ -29,7 +29,7 @@ export const ProjectShowcase: React.FC = () => {
             {activeTab === 'all-github' && (
               <motion.div
                 layoutId="projectMainTab"
-                className="absolute inset-0 bg-[#4F8CFF] rounded-xl shadow-[0_4px_20px_rgba(79,140,255,0.4)]"
+                className="absolute inset-0 bg-[#10F5A0] rounded-xl shadow-[0_4px_20px_rgba(79,140,255,0.4)]"
                 transition={{ type: 'spring', stiffness: 400, damping: 30 }}
               />
             )}
@@ -46,7 +46,7 @@ export const ProjectShowcase: React.FC = () => {
             {activeTab === 'case-studies' && (
               <motion.div
                 layoutId="projectMainTab"
-                className="absolute inset-0 bg-[#4F8CFF] rounded-xl shadow-[0_4px_20px_rgba(79,140,255,0.4)]"
+                className="absolute inset-0 bg-[#10F5A0] rounded-xl shadow-[0_4px_20px_rgba(79,140,255,0.4)]"
                 transition={{ type: 'spring', stiffness: 400, damping: 30 }}
               />
             )}
@@ -87,7 +87,7 @@ export const ProjectShowcase: React.FC = () => {
           {/* Additional Full-Stack Projects */}
           <div className="max-w-7xl mx-auto px-6 pt-20">
             <div className="mb-10 space-y-2">
-              <span className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-[#4F8CFF] font-semibold">
+              <span className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-[#10F5A0] font-semibold">
                 <Layers className="w-3.5 h-3.5" />
                 Full-Stack &amp; Web Applications
               </span>
@@ -116,7 +116,7 @@ export const ProjectShowcase: React.FC = () => {
                           {project.metrics.slice(0, 2).map((m) => (
                             <span
                               key={m.label}
-                              className="px-2 py-0.5 rounded-md bg-[#4F8CFF]/15 border border-[#4F8CFF]/30 text-[10px] font-mono text-[#93C5FD]"
+                              className="px-2 py-0.5 rounded-md bg-[#10F5A0]/15 border border-[#10F5A0]/30 text-[10px] font-mono text-[#93C5FD]"
                             >
                               {m.value}
                             </span>
@@ -128,7 +128,7 @@ export const ProjectShowcase: React.FC = () => {
                         <h4 className="text-xl font-bold text-[#F5F5F7]">
                           {project.title}
                         </h4>
-                        <p className="text-xs font-mono text-[#4F8CFF] mt-1">
+                        <p className="text-xs font-mono text-[#10F5A0] mt-1">
                           {project.subtitle}
                         </p>
                       </div>
@@ -170,7 +170,7 @@ export const ProjectShowcase: React.FC = () => {
                           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-[#F5F5F7] text-xs font-mono font-semibold transition-colors"
                           data-cursor="hover"
                         >
-                          <Github className="w-3.5 h-3.5 text-[#4F8CFF]" />
+                          <Github className="w-3.5 h-3.5 text-[#10F5A0]" />
                           <span>GitHub Code</span>
                         </a>
                       )}

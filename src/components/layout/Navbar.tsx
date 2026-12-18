@@ -72,14 +72,14 @@ export const Navbar: React.FC = () => {
               <svg className="w-5 h-5" viewBox="0 0 100 100" fill="none">
                 <path
                   d="M30 68V32H44C52 32 58 37 58 45C58 53 52 58 44 58H30"
-                  stroke="#4F8CFF"
+                  stroke="#10F5A0"
                   strokeWidth="8"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
                 <path
                   d="M50 50L68 68"
-                  stroke="#4F8CFF"
+                  stroke="#10F5A0"
                   strokeWidth="8"
                   strokeLinecap="round"
                 />
@@ -100,7 +100,7 @@ export const Navbar: React.FC = () => {
                     {isActive && (
                       <motion.div
                         layoutId="activeNavPill"
-                        className="absolute inset-0 bg-[#4F8CFF]/20 border border-[#4F8CFF]/40 rounded-full"
+                        className="absolute inset-0 bg-[#10F5A0]/20 border border-[#10F5A0]/40 rounded-full"
                         transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                       />
                     )}

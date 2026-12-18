@@ -11,13 +11,33 @@ export const HeroSection: React.FC = () => {
   return (
     <section
       id="hero"
-      className="relative min-h-[92vh] flex items-center justify-center pt-24 pb-16 px-6 overflow-hidden select-none"
+      className="relative min-h-screen flex flex-col justify-between pt-20 pb-12 px-6 overflow-hidden select-none"
     >
       {/* Background ambient radial gradients */}
-      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#4F8CFF]/10 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-10 right-10 w-[400px] h-[400px] bg-[#38BDF8]/5 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[560px] h-[560px] bg-[#10F5A0]/10 rounded-full blur-[160px] pointer-events-none animate-pulse-glow" />
+      <div className="absolute bottom-10 right-10 w-[480px] h-[480px] bg-[#E6C78B]/10 rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/2 right-1/3 w-[380px] h-[380px] bg-[#7C5CFF]/10 rounded-full blur-[140px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      {/* Top Editorial Luxury Ticker */}
+      <div className="w-full max-w-7xl mx-auto mb-8 overflow-hidden border-y border-[#E6C78B]/15 py-2.5 bg-white/[0.015] backdrop-blur-md">
+        <div className="animate-marquee flex items-center gap-10 text-[11px] font-mono uppercase tracking-[0.25em] text-[#E6C78B]/80">
+          <span>CandorWorks · Alacrity Trade Platform</span>
+          <span className="text-[#10F5A0]">✦</span>
+          <span>Full Stack + AI Developer</span>
+          <span className="text-[#7C5CFF]">✦</span>
+          <span>React 19 · TypeScript · FastAPI · pgvector</span>
+          <span className="text-[#10F5A0]">✦</span>
+          <span>Naukri BrandQuezt #21 · Best Coder (JSpiders)</span>
+          <span className="text-[#E6C78B]">✦</span>
+          <span>CandorWorks · Alacrity Trade Platform</span>
+          <span className="text-[#10F5A0]">✦</span>
+          <span>Full Stack + AI Developer</span>
+          <span className="text-[#7C5CFF]">✦</span>
+          <span>React 19 · TypeScript · FastAPI · pgvector</span>
+        </div>
+      </div>
+
+      <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center my-auto">
         {/* Left Column — Copy & Intro */}
         <motion.div
           variants={staggerContainer}
@@ -34,9 +54,9 @@ export const HeroSection: React.FC = () => {
 
           {/* H1 Heading */}
           <motion.div variants={lineReveal} className="overflow-hidden">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#F5F5F7]">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-[#F6F7FA]">
               Hello, I'm{' '}
-              <span className="gradient-accent-text block sm:inline">
+              <span className="font-[family-name:var(--font-editorial)] italic font-semibold bg-gradient-to-r from-[#F6F7FA] via-[#E6C78B] to-[#10F5A0] bg-clip-text text-transparent block sm:inline">
                 Guruvishnu.
               </span>
             </h1>
@@ -51,12 +71,14 @@ export const HeroSection: React.FC = () => {
           {/* Positioning Statement */}
           <motion.p
             variants={fadeInUp}
-            className="text-[#8A8A8E] text-base sm:text-lg md:text-xl leading-relaxed max-w-2xl font-sans"
+            className="text-[#94A3B8] text-base sm:text-lg md:text-xl leading-relaxed max-w-2xl font-sans"
           >
-            I'm a Frontend Engineer at{' '}
-            <strong className="text-[#F5F5F7] font-semibold">CandorWorks</strong> passionate about
-            building clean, fast, and responsive React applications. I focus on writing clean
-            TypeScript, building reusable UI component libraries, and optimizing frontend user experiences.
+            Full Stack + AI Developer at{' '}
+            <strong className="text-[#F4F7FB] font-semibold">CandorWorks</strong> with 1+ year of
+            professional frontend experience. I build responsive{' '}
+            <span className="text-[#10F5A0] font-medium">React & TypeScript</span> interfaces,{' '}
+            <span className="text-[#7C5CFF] font-medium">Python/FastAPI</span> backends, and{' '}
+            <span className="text-[#22D3EE] font-medium">RAG + pgvector</span> AI systems.
           </motion.p>
 
           {/* CTAs */}
@@ -78,20 +100,38 @@ export const HeroSection: React.FC = () => {
               href="/Guruvishnu_Kajagar_Resume.pdf"
               target="_blank"
             >
-              <Download className="w-4 h-4 text-[#4F8CFF]" />
+              <Download className="w-4 h-4 text-[#10F5A0]" />
               <span>Download Resume</span>
             </MagneticButton>
           </motion.div>
         </motion.div>
 
-        {/* Right Column — Interactive 3D Flippable Profile Photo Card */}
+        {/* Right Column — Luxury Bento Stack */}
         <motion.div
           initial={{ opacity: 0, scale: 0.92 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-5 relative flex justify-center items-center"
+          transition={{ duration: 1, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+          className="lg:col-span-5 relative flex flex-col items-center gap-4"
         >
           <FlippableProfileCard />
+
+          {/* Mini-Bento Highlights */}
+          <div className="grid grid-cols-2 gap-3 w-full max-w-[380px]">
+            <div className="glass-card p-3.5 flex flex-col gap-1">
+              <span className="text-[10px] font-mono uppercase tracking-widest text-[#E6C78B]">
+                Experience
+              </span>
+              <span className="text-lg font-bold text-[#F6F7FA]">1+ Year</span>
+              <span className="text-xs text-[#94A3B8]">CandorWorks · React</span>
+            </div>
+            <div className="glass-card p-3.5 flex flex-col gap-1">
+              <span className="text-[10px] font-mono uppercase tracking-widest text-[#10F5A0]">
+                Recognition
+              </span>
+              <span className="text-lg font-bold text-[#F6F7FA]">Naukri #21</span>
+              <span className="text-xs text-[#94A3B8]">Best Coder · JSpiders</span>
+            </div>
+          </div>
         </motion.div>
       </div>
 
@@ -107,7 +147,7 @@ export const HeroSection: React.FC = () => {
           animate={{ y: [0, 6, 0] }}
           transition={{ repeat: Infinity, duration: 1.8, ease: 'easeInOut' }}
         >
-          <ArrowDown className="w-4 h-4 text-[#4F8CFF]" />
+          <ArrowDown className="w-4 h-4 text-[#10F5A0]" />
         </motion.div>
       </motion.div>
     </section>

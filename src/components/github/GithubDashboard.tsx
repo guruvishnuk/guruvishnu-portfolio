@@ -63,7 +63,7 @@ export const GithubDashboard: React.FC = () => {
           </h2>
           <p className="text-[#8A8A8E] text-base md:text-lg">
             Live open-source statistics, repository metrics, language breakdowns, and contribution heatmap for{' '}
-            <span className="text-[#4F8CFF] font-semibold">@{DEFAULT_USERNAME}</span>.
+            <span className="text-[#10F5A0] font-semibold">@{DEFAULT_USERNAME}</span>.
           </p>
         </div>
 
@@ -82,10 +82,10 @@ export const GithubDashboard: React.FC = () => {
             href={`https://github.com/${DEFAULT_USERNAME}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="glass-pill px-4 py-2 flex items-center gap-2 text-xs font-mono text-[#F5F5F7] hover:text-[#4F8CFF] transition-colors"
+            className="glass-pill px-4 py-2 flex items-center gap-2 text-xs font-mono text-[#F5F5F7] hover:text-[#10F5A0] transition-colors"
             data-cursor="hover"
           >
-            <Github className="w-4 h-4 text-[#4F8CFF]" />
+            <Github className="w-4 h-4 text-[#10F5A0]" />
             <span>@{DEFAULT_USERNAME}</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
           </a>
@@ -104,7 +104,7 @@ export const GithubDashboard: React.FC = () => {
           <GlassCard className="p-6 h-full flex flex-col justify-between space-y-4">
             <div className="flex items-center justify-between">
               <span className="text-xs font-mono text-[#8A8A8E] uppercase">Total Repositories</span>
-              <FolderGit2 className="w-5 h-5 text-[#4F8CFF]" />
+              <FolderGit2 className="w-5 h-5 text-[#10F5A0]" />
             </div>
             <div className="text-4xl font-bold text-white gradient-accent-text">
               {isLoading ? '...' : totalRepos}
@@ -165,7 +165,7 @@ export const GithubDashboard: React.FC = () => {
           <GlassCard className="p-6 md:p-8 space-y-4">
             <div className="flex items-center justify-between pb-3 border-b border-white/10">
               <span className="text-xs font-mono text-[#8A8A8E] uppercase flex items-center gap-2">
-                <GitCommit className="w-4 h-4 text-[#4F8CFF]" />
+                <GitCommit className="w-4 h-4 text-[#10F5A0]" />
                 Recent Commit Activity Feed
               </span>
               <span className="text-xs font-mono text-emerald-400 flex items-center gap-1.5">
@@ -187,14 +187,14 @@ export const GithubDashboard: React.FC = () => {
                   return (
                     <div
                       key={idx}
-                      className="p-3 rounded-xl bg-white/5 border border-white/10 hover:border-[#4F8CFF]/40 flex flex-col md:flex-row md:items-center justify-between gap-3 font-mono text-xs transition-all hover:bg-white/[0.07]"
+                      className="p-3 rounded-xl bg-white/5 border border-white/10 hover:border-[#10F5A0]/40 flex flex-col md:flex-row md:items-center justify-between gap-3 font-mono text-xs transition-all hover:bg-white/[0.07]"
                     >
                       <div className="flex items-center gap-3 min-w-[200px]">
                         <a
                           href={targetUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="px-2.5 py-1 rounded-md bg-[#4F8CFF]/15 border border-[#4F8CFF]/40 text-[#4F8CFF] text-[11px] font-bold hover:bg-[#4F8CFF] hover:text-white transition-all flex items-center gap-1 shrink-0"
+                          className="px-2.5 py-1 rounded-md bg-[#10F5A0]/15 border border-[#10F5A0]/40 text-[#10F5A0] text-[11px] font-bold hover:bg-[#10F5A0] hover:text-white transition-all flex items-center gap-1 shrink-0"
                           title="Open commit on GitHub"
                         >
                           <span>{commit.sha}</span>
@@ -205,7 +205,7 @@ export const GithubDashboard: React.FC = () => {
                           href={`https://github.com/${commit.repo}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-[#F5F5F7] font-semibold hover:text-[#4F8CFF] transition-colors truncate"
+                          className="text-[#F5F5F7] font-semibold hover:text-[#10F5A0] transition-colors truncate"
                         >
                           {commit.repo}
                         </a>

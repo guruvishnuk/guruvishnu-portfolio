@@ -140,15 +140,15 @@ export const Hero3DScene: React.FC = () => {
       ctx.translate(reactCenterX, reactCenterY);
 
       // Central nucleus dot
-      ctx.fillStyle = '#4F8CFF';
-      ctx.shadowColor = '#4F8CFF';
+      ctx.fillStyle = '#10F5A0';
+      ctx.shadowColor = '#10F5A0';
       ctx.shadowBlur = 15;
       ctx.beginPath();
       ctx.arc(0, 0, 7, 0, Math.PI * 2);
       ctx.fill();
 
       // 3 Elliptical Orbit Rings rotated
-      ctx.strokeStyle = '#4F8CFF';
+      ctx.strokeStyle = '#10F5A0';
       ctx.lineWidth = 2;
 
       for (let i = 0; i < 3; i++) {
@@ -175,7 +175,7 @@ export const Hero3DScene: React.FC = () => {
       ctx.fillStyle = '#8A8A8E';
       ctx.font = '10px "Geist Mono", monospace';
       ctx.fillText('<Code />', card1X + 14, card1Y + 22);
-      ctx.fillStyle = '#4F8CFF';
+      ctx.fillStyle = '#10F5A0';
       ctx.fillText('React 19', card1X + 14, card1Y + 38);
 
       // Floating Performance Card Right

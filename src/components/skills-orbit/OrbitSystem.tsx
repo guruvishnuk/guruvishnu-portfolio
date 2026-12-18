@@ -9,15 +9,15 @@ import { Atom, Cloud, Code, Database, FileCode2, GitBranch, Globe, Layers, Layou
 import { useReducedMotion } from '../../hooks/useReducedMotion';
 
 const iconMap: Record<string, React.ReactNode> = {
-  Atom: <Atom className="w-5 h-5 text-[#4F8CFF]" />,
+  Atom: <Atom className="w-5 h-5 text-[#10F5A0]" />,
   FileCode2: <FileCode2 className="w-5 h-5 text-[#38BDF8]" />,
-  Globe: <Globe className="w-5 h-5 text-[#4F8CFF]" />,
+  Globe: <Globe className="w-5 h-5 text-[#10F5A0]" />,
   Code: <Code className="w-5 h-5 text-amber-400" />,
   Server: <Server className="w-5 h-5 text-orange-400" />,
   Network: <Network className="w-5 h-5 text-emerald-400" />,
   Database: <Database className="w-5 h-5 text-blue-400" />,
   Palette: <Palette className="w-5 h-5 text-teal-400" />,
-  Sparkles: <Sparkles className="w-5 h-5 text-[#4F8CFF]" />,
+  Sparkles: <Sparkles className="w-5 h-5 text-[#10F5A0]" />,
   GitBranch: <GitBranch className="w-5 h-5 text-purple-400" />,
   Layout: <Layout className="w-5 h-5 text-rose-400" />,
   ShieldCheck: <ShieldCheck className="w-5 h-5 text-emerald-400" />,
@@ -58,12 +58,12 @@ export const OrbitSystem: React.FC = () => {
       <div className="relative w-full max-w-[700px] h-[580px] sm:h-[650px] mx-auto flex items-center justify-center">
         {/* Core Glowing React Logo */}
         <motion.div
-          className="absolute z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#0a0a0c] border-2 border-[#4F8CFF] shadow-[0_0_50px_rgba(79,140,255,0.4)] flex flex-col items-center justify-center gap-1 cursor-pointer"
+          className="absolute z-20 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#0a0a0c] border-2 border-[#10F5A0] shadow-[0_0_50px_rgba(79,140,255,0.4)] flex flex-col items-center justify-center gap-1 cursor-pointer"
           animate={{ rotate: prefersReduced ? 0 : 360 }}
           transition={{ repeat: Infinity, duration: 25, ease: 'linear' }}
           data-cursor="hover"
         >
-          <Atom className="w-10 h-10 text-[#4F8CFF] animate-pulse" />
+          <Atom className="w-10 h-10 text-[#10F5A0] animate-pulse" />
           <span className="text-[10px] font-mono font-bold text-[#F5F5F7]">CORE</span>
         </motion.div>
 
@@ -100,8 +100,8 @@ export const OrbitSystem: React.FC = () => {
                     transition={{ repeat: Infinity, duration: 30, ease: 'linear' }}
                     className="flex flex-col items-center"
                   >
-                    <div className="w-11 h-11 rounded-full bg-[#0a0a0c] border border-white/15 hover:border-[#4F8CFF] hover:bg-[#4F8CFF]/20 backdrop-blur-xl flex items-center justify-center shadow-lg transition-all">
-                      {iconMap[skill.iconName] || <Code className="w-5 h-5 text-[#4F8CFF]" />}
+                    <div className="w-11 h-11 rounded-full bg-[#0a0a0c] border border-white/15 hover:border-[#10F5A0] hover:bg-[#10F5A0]/20 backdrop-blur-xl flex items-center justify-center shadow-lg transition-all">
+                      {iconMap[skill.iconName] || <Code className="w-5 h-5 text-[#10F5A0]" />}
                     </div>
                     <span className="text-[10px] font-mono font-semibold text-[#F5F5F7] bg-black/60 px-1.5 py-0.5 rounded mt-1 whitespace-nowrap border border-white/10">
                       {skill.name}
@@ -219,7 +219,7 @@ export const OrbitSystem: React.FC = () => {
             className="p-3 flex items-center gap-3 cursor-pointer"
           >
             <div className="p-2 rounded-lg bg-white/5 border border-white/10">
-              {iconMap[skill.iconName] || <Code className="w-4 h-4 text-[#4F8CFF]" />}
+              {iconMap[skill.iconName] || <Code className="w-4 h-4 text-[#10F5A0]" />}
             </div>
             <div>
               <p className="text-xs font-bold text-[#F5F5F7]">{skill.name}</p>
