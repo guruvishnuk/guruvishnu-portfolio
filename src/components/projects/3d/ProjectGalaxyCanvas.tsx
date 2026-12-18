@@ -48,7 +48,7 @@ export const ProjectGalaxyCanvas: React.FC<ProjectGalaxyCanvasProps> = ({ repos,
     <div className="relative w-full max-w-6xl mx-auto min-h-[600px] sm:min-h-[660px] py-6 flex flex-col items-center justify-center select-none overflow-hidden rounded-3xl bg-[#07080c]/90 border border-white/10 shadow-2xl">
       {/* Background Cosmic Grid & Particle Dust */}
       <div className="absolute inset-0 pointer-events-none flex items-center justify-center">
-        <div className="w-[650px] h-[650px] rounded-full bg-radial from-[#4F8CFF]/10 via-purple-900/5 to-transparent blur-3xl" />
+        <div className="w-[650px] h-[650px] rounded-full bg-radial from-[#10F5A0]/10 via-purple-900/5 to-transparent blur-3xl" />
 
         {/* Ambient Floating Particle Dust */}
         {Array.from({ length: 24 }).map((_, i) => (
@@ -67,12 +67,12 @@ export const ProjectGalaxyCanvas: React.FC<ProjectGalaxyCanvasProps> = ({ repos,
 
       {/* Galaxy Core Header */}
       <div className="absolute top-6 left-6 z-20 flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/60 border border-white/10 backdrop-blur-md text-xs font-mono text-white/80">
-        <Sparkles className="w-3.5 h-3.5 text-[#4F8CFF] animate-spin" />
+        <Sparkles className="w-3.5 h-3.5 text-[#10F5A0] animate-spin" />
         <span>Interactive Project Galaxy</span>
         <span className="text-white/30">•</span>
         <button
           onClick={() => setIsOrbiting(!isOrbiting)}
-          className="text-[#4F8CFF] hover:underline"
+          className="text-[#10F5A0] hover:underline"
         >
           {isOrbiting ? 'Pause Orbit' : 'Resume Orbit'}
         </button>
@@ -81,8 +81,8 @@ export const ProjectGalaxyCanvas: React.FC<ProjectGalaxyCanvasProps> = ({ repos,
       {/* Orbit Galaxy Visual Container */}
       <div className="relative w-full max-w-[620px] h-[480px] sm:h-[540px] mx-auto flex items-center justify-center">
         {/* Central Core Node (@guruvishnuk) */}
-        <div className="absolute z-30 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#0a0a0c] border-2 border-[#4F8CFF] shadow-[0_0_60px_rgba(79,140,255,0.5)] flex flex-col items-center justify-center gap-1 cursor-pointer">
-          <div className="w-8 h-8 rounded-full bg-[#4F8CFF]/20 border border-[#4F8CFF] flex items-center justify-center text-[#4F8CFF] font-bold">
+        <div className="absolute z-30 w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#0a0a0c] border-2 border-[#10F5A0] shadow-[0_0_60px_rgba(79,140,255,0.5)] flex flex-col items-center justify-center gap-1 cursor-pointer">
+          <div className="w-8 h-8 rounded-full bg-[#10F5A0]/20 border border-[#10F5A0] flex items-center justify-center text-[#10F5A0] font-bold">
             GK
           </div>
           <span className="text-[10px] font-mono font-bold text-[#F5F5F7]">@guruvishnuk</span>
@@ -90,7 +90,7 @@ export const ProjectGalaxyCanvas: React.FC<ProjectGalaxyCanvasProps> = ({ repos,
         </div>
 
         {/* Ring 1 — Inner Orbit (Radius 160px) */}
-        <div className="absolute w-[320px] h-[320px] sm:w-[360px] sm:h-[360px] rounded-full border border-[#4F8CFF]/20 shadow-[0_0_20px_rgba(79,140,255,0.1)] pointer-events-none">
+        <div className="absolute w-[320px] h-[320px] sm:w-[360px] sm:h-[360px] rounded-full border border-[#10F5A0]/20 shadow-[0_0_20px_rgba(79,140,255,0.1)] pointer-events-none">
           <div className="w-full h-full relative">
             {innerRing.map((repo, idx) => {
               const baseAngle = (idx / innerRing.length) * 360;
@@ -120,7 +120,7 @@ export const ProjectGalaxyCanvas: React.FC<ProjectGalaxyCanvasProps> = ({ repos,
                       className={`w-12 h-12 rounded-full bg-[#0d0e14] border-2 transition-all duration-300 flex items-center justify-center shadow-lg group-hover:scale-125 ${
                         repo.hasLiveDemo
                           ? 'border-emerald-400 shadow-[0_0_20px_rgba(16,185,129,0.5)]'
-                          : 'border-white/20 group-hover:border-[#4F8CFF] shadow-[0_0_15px_rgba(79,140,255,0.3)]'
+                          : 'border-white/20 group-hover:border-[#10F5A0] shadow-[0_0_15px_rgba(79,140,255,0.3)]'
                       }`}
                     >
                       <span
@@ -130,7 +130,7 @@ export const ProjectGalaxyCanvas: React.FC<ProjectGalaxyCanvasProps> = ({ repos,
                     </div>
 
                     {/* Planet Label */}
-                    <span className="text-[10px] font-mono font-semibold text-white bg-black/80 px-2 py-0.5 rounded-full mt-1.5 whitespace-nowrap border border-white/10 group-hover:border-[#4F8CFF] group-hover:text-[#4F8CFF] transition-colors">
+                    <span className="text-[10px] font-mono font-semibold text-white bg-black/80 px-2 py-0.5 rounded-full mt-1.5 whitespace-nowrap border border-white/10 group-hover:border-[#10F5A0] group-hover:text-[#10F5A0] transition-colors">
                       {repo.name}
                     </span>
                   </div>
@@ -215,7 +215,7 @@ export const ProjectGalaxyCanvas: React.FC<ProjectGalaxyCanvasProps> = ({ repos,
               {hoveredRepo.hasLiveDemo ? (
                 <button
                   onClick={() => onSelectLiveDemo(hoveredRepo)}
-                  className="px-3.5 py-1.5 rounded-xl bg-[#4F8CFF] hover:bg-blue-600 text-white text-xs font-bold flex items-center gap-1.5 shadow-[0_0_15px_rgba(79,140,255,0.4)] transition-all"
+                  className="px-3.5 py-1.5 rounded-xl bg-[#10F5A0] hover:bg-blue-600 text-white text-xs font-bold flex items-center gap-1.5 shadow-[0_0_15px_rgba(79,140,255,0.4)] transition-all"
                 >
                   <Play className="w-3.5 h-3.5 fill-current" />
                   <span>Launch Live</span>

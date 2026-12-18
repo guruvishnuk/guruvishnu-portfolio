@@ -2,49 +2,48 @@ import { TimelineMilestone } from '../types/portfolio';
 
 export const timelineData: TimelineMilestone[] = [
   {
-    year: '2025 - Present',
-    title: 'Frontend Engineer',
-    company: 'CandorWorks',
-    role: 'Frontend Development & UI Optimization',
-    description: 'Developing responsive web platforms, assessment tools, and client-facing web dashboards at CandorWorks.',
-    impact: 'Built reusable React components, optimized data table fetching with debouncing and caching, and improved mobile layout consistency.',
-    metrics: ['Reduced Redundant API Requests', 'Built Modular UI Library', 'Faster Page Load Times'],
+    year: 'Oct 2025 – Present',
+    title: 'Frontend Developer',
+    company: 'CandorWorks · Pune, India',
+    role: 'Alacrity Trade Platform & React Architecture',
+    description:
+      'Develop and maintain responsive React.js interfaces for business application workflows, using reusable components and a clean, maintainable UI structure.',
+    impact:
+      'Integrated RESTful backend services with Axios, connected features to Python- and PostgreSQL-backed services, and built shipment, customs, and document-related user journeys for the Alacrity trade platform.',
+    metrics: ['Alacrity Trade Platform', 'React Hooks & Axios', 'Lazy Loading & A11y'],
     active: true,
   },
   {
-    year: '2025 Q3',
-    title: 'Data Import-Export Module',
-    company: 'CandorWorks',
-    role: 'Frontend Developer',
-    description: 'Designed and implemented a user-friendly CSV/JSON data upload and preview interface for large lead datasets.',
-    impact: 'Added client-side file validation and chunked parsing, preventing browser tab freezes when uploading multi-thousand row files.',
-    metrics: ['Smooth Large File Parsing', 'Zero Thread Lock', 'Clear Error Messages'],
+    year: 'Feb 2025 – Oct 2025',
+    title: 'Full Stack Development Intern / Trainee',
+    company: 'QSpiders / JSpiders · India',
+    role: 'Core Java, SQL & Full Stack Training',
+    description:
+      'Completed an eight-month full stack development program covering Core Java, object-oriented programming, SQL, and web technologies.',
+    impact:
+      'Built database-driven application features using Core Java, SQL, HTML, CSS, and JavaScript with exposure to React.js. Awarded Best Coder of the Batch / Programmer of the Week (Java).',
+    metrics: ['Core Java & OOP', 'SQL & Relational Data', 'Best Coder of the Batch'],
   },
   {
-    year: '2025 Q1',
-    title: 'Candidate Assessment Platform',
-    company: 'CandorWorks',
-    role: 'Frontend Developer',
-    description: 'Developed key candidate test-taking user interface featuring timer controls, question navigation, and real-time autosave.',
-    impact: 'Shipped clean, responsive interfaces that ensured reliable candidate test submissions across desktop and mobile devices.',
-    metrics: ['Responsive UI across Devices', 'Reliable Autosave', 'High Candidate Completion'],
+    year: '2025',
+    title: 'B.E. – Computer Science & Engineering',
+    company: 'Visvesvaraya Technological University (VTU) · Karnataka',
+    role: 'Undergraduate Degree & Selected Projects',
+    description:
+      'Graduated in Computer Science & Engineering while building full-stack and AI-powered applications including Compliance & Contract Intelligence Copilot (RAG + pgvector) and Interactive 3D Developer Portfolio.',
+    impact:
+      'Ranked #21 in Naukri BrandQuezt Java Full Stack Development (June 2025) and shipped production-grade RAG & 3D web applications.',
+    metrics: ['B.E. CSE (2025)', 'Naukri BrandQuezt #21', 'RAG & 3D Web'],
   },
   {
-    year: '2024 - 2025',
-    title: 'Reusable UI Component Library',
-    company: 'CandorWorks',
-    role: 'UI Developer',
-    description: 'Created a centralized collection of accessible, styled UI components using React, Tailwind CSS, and Radix primitives.',
-    impact: 'Standardized UI design across internal projects, saving development time when building new forms, tables, and modal dialogs.',
-    metrics: ['15+ Core UI Components', 'Consistent Styling', 'Improved Dev Speed'],
-  },
-  {
-    year: '2024',
-    title: 'Software Development Projects',
-    company: 'Engineering Projects',
-    role: 'Full-Stack Developer',
-    description: 'Built full-stack web applications combining React frontends with Java Spring Boot backend services and MySQL databases.',
-    impact: 'Successfully created Fresh Bites food ordering app and Secure E-Voting portal with clean user interfaces and secure data handling.',
-    metrics: ['Clean React Architecture', 'RESTful API Integration', 'Responsive Design'],
+    year: 'Oct 2022 – Nov 2022',
+    title: 'Frontend Development Intern',
+    company: 'S V Mind Logic · India',
+    role: 'Notes Hub Project',
+    description:
+      'Developed frontend pages for the Notes Hub project using HTML, CSS, and JavaScript.',
+    impact:
+      'Practised structuring web pages, styling clean interfaces, and adding client-side interactions.',
+    metrics: ['HTML5 & CSS3', 'JavaScript DOM', 'Notes Hub UI'],
   },
 ];

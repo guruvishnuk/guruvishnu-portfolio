@@ -4,7 +4,7 @@ import { Badge } from '../ui/Badge';
 import { Sparkles, Move } from 'lucide-react';
 
 const tags = [
-  { name: 'Analytics Dashboards', color: '#4F8CFF' },
+  { name: 'Analytics Dashboards', color: '#10F5A0' },
   { name: '60FPS Micro-Animations', color: '#EC4899' },
   { name: 'Performance Tooling', color: '#10B981' },
   { name: 'Design System Primitives', color: '#F59E0B' },
@@ -23,7 +23,7 @@ export const TagCloud: React.FC = () => {
           Things I Love Building
         </h2>
         <p className="text-[#8A8A8E] text-sm sm:text-base flex items-center justify-center gap-1.5">
-          <Move className="w-4 h-4 text-[#4F8CFF]" />
+          <Move className="w-4 h-4 text-[#10F5A0]" />
           <span>Interactive drag-enabled tech chips—try tossing them around!</span>
         </p>
       </div>

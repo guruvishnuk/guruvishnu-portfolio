@@ -7,7 +7,7 @@ interface SparklineProps {
 
 export const Sparkline: React.FC<SparklineProps> = ({
   data,
-  color = '#4F8CFF',
+  color = '#10F5A0',
 }) => {
   if (!data || data.length < 2) return null;
 

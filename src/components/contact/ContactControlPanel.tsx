@@ -39,11 +39,11 @@ export const ContactControlPanel: React.FC = () => {
 
               <div className="space-y-1.5 pt-1 font-mono text-xs text-[#F5F5F7]">
                 <div className="flex items-center gap-2 text-[#8A8A8E]">
-                  <MapPin className="w-3.5 h-3.5 text-[#4F8CFF]" />
+                  <MapPin className="w-3.5 h-3.5 text-[#10F5A0]" />
                   <span>Pune, India (IST / UTC +5:30)</span>
                 </div>
                 <div className="flex items-center gap-2 text-[#8A8A8E]">
-                  <Clock className="w-3.5 h-3.5 text-[#4F8CFF]" />
+                  <Clock className="w-3.5 h-3.5 text-[#10F5A0]" />
                   <span>Response Time: Within 24 Hours</span>
                 </div>
               </div>
@@ -53,12 +53,12 @@ export const ContactControlPanel: React.FC = () => {
             <div className="space-y-3 font-mono text-xs">
               <a
                 href={`mailto:${CONTACT_EMAIL}`}
-                className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-[#4F8CFF]/50 flex items-center justify-between group transition-colors"
+                className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-[#10F5A0]/50 flex items-center justify-between group transition-colors"
                 data-cursor="hover"
                 title={`Send direct email to ${CONTACT_EMAIL}`}
               >
                 <div className="flex items-center gap-3">
-                  <Mail className="w-4 h-4 text-[#4F8CFF]" />
+                  <Mail className="w-4 h-4 text-[#10F5A0]" />
                   <span className="text-[#F5F5F7] font-semibold">Direct Email</span>
                 </div>
                 <span className="text-[#8A8A8E] group-hover:text-white transition-colors truncate max-w-[200px] sm:max-w-none">
@@ -70,7 +70,7 @@ export const ContactControlPanel: React.FC = () => {
                 href="https://www.linkedin.com/in/guruvishnu-kajagar-/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-[#4F8CFF]/50 flex items-center justify-between group transition-colors"
+                className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-[#10F5A0]/50 flex items-center justify-between group transition-colors"
                 data-cursor="hover"
               >
                 <div className="flex items-center gap-3">
@@ -86,14 +86,14 @@ export const ContactControlPanel: React.FC = () => {
                 href="https://github.com/guruvishnuk"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-[#4F8CFF]/50 flex items-center justify-between group transition-colors"
+                className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-[#10F5A0]/50 flex items-center justify-between group transition-colors"
                 data-cursor="hover"
               >
                 <div className="flex items-center gap-3">
                   <Github className="w-4 h-4 text-purple-400" />
                   <span className="text-[#F5F5F7] font-semibold">GitHub Deck</span>
                 </div>
-                <span className="text-[#8A8A8E] group-hover:text-[#4F8CFF] transition-colors">
+                <span className="text-[#8A8A8E] group-hover:text-[#10F5A0] transition-colors">
                   @guruvishnuk
                 </span>
               </a>
@@ -101,7 +101,7 @@ export const ContactControlPanel: React.FC = () => {
               <a
                 href="/Guruvishnu_Kajagar_Resume.pdf"
                 target="_blank"
-                className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-[#4F8CFF]/50 flex items-center justify-between group transition-colors"
+                className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-[#10F5A0]/50 flex items-center justify-between group transition-colors"
                 data-cursor="hover"
               >
                 <div className="flex items-center gap-3">

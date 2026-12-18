@@ -36,7 +36,7 @@ export const TerminalBoot: React.FC = () => {
             <span className="w-3 h-3 rounded-full bg-green-500/80 inline-block" />
           </div>
           <div className="flex items-center gap-2 text-xs font-mono text-[#8A8A8E]">
-            <TerminalIcon className="w-3.5 h-3.5 text-[#4F8CFF]" />
+            <TerminalIcon className="w-3.5 h-3.5 text-[#10F5A0]" />
             <span>guruvishnu@candorworks ~ zsh</span>
           </div>
           <div className="w-12" /> {/* spacer */}
@@ -67,7 +67,7 @@ export const TerminalBoot: React.FC = () => {
                 <span
                   className={
                     isHeader
-                      ? 'text-[#4F8CFF] font-semibold'
+                      ? 'text-[#10F5A0] font-semibold'
                       : isSuccess
                       ? 'text-[#F5F5F7]'
                       : 'text-[#8A8A8E]'
@@ -85,7 +85,7 @@ export const TerminalBoot: React.FC = () => {
               <span
                 className={
                   currentLineText.startsWith('>')
-                    ? 'text-[#4F8CFF] font-semibold'
+                    ? 'text-[#10F5A0] font-semibold'
                     : currentLineText.startsWith('✓')
                     ? 'text-[#F5F5F7]'
                     : 'text-[#8A8A8E]'
@@ -96,7 +96,7 @@ export const TerminalBoot: React.FC = () => {
               <motion.span
                 animate={{ opacity: [1, 0, 1] }}
                 transition={{ repeat: Infinity, duration: 0.8 }}
-                className="w-2 h-4 bg-[#4F8CFF] inline-block"
+                className="w-2 h-4 bg-[#10F5A0] inline-block"
               />
             </div>
           )}
@@ -113,7 +113,7 @@ export const TerminalBoot: React.FC = () => {
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span>Process exited with code 0</span>
               </div>
-              <span className="text-[#4F8CFF]">Environment initialized in 1.1s</span>
+              <span className="text-[#10F5A0]">Environment initialized in 1.1s</span>
             </motion.div>
           )}
         </div>

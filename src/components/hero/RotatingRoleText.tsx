@@ -2,7 +2,11 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { SIGNATURE_EASE } from '../../lib/utils';
 
-const roles = ['React Developer', 'Performance Enthusiast', 'Problem Solver'];
+const roles = [
+  'Full Stack + AI Developer',
+  'React & TypeScript Engineer',
+  'RAG & FastAPI Builder',
+];
 
 export const RotatingRoleText: React.FC = () => {
   const [index, setIndex] = useState(0);

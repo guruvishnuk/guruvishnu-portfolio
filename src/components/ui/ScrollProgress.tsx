@@ -19,7 +19,7 @@ export const ScrollProgress: React.FC = () => {
   return (
     <div className="fixed top-0 left-0 right-0 h-[2px] z-50 bg-white/5">
       <motion.div
-        className="h-full bg-gradient-to-r from-[#4F8CFF] via-[#38BDF8] to-[#4F8CFF] shadow-[0_0_12px_#4F8CFF]"
+        className="h-full bg-gradient-to-r from-[#10F5A0] via-[#38BDF8] to-[#10F5A0] shadow-[0_0_12px_#10F5A0]"
         style={{ width: `${scrollPercent}%` }}
         transition={{ ease: 'linear', duration: 0.1 }}
       />

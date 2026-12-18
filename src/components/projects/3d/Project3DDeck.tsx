@@ -86,8 +86,8 @@ export const Project3DDeck: React.FC<Project3DDeckProps> = ({ repos, onSelectLiv
     >
       {/* Background Holographic Glow & Radial Grids */}
       <div className="absolute inset-0 pointer-events-none flex items-center justify-center">
-        <div className="w-[500px] h-[500px] rounded-full bg-radial from-[#4F8CFF]/15 via-purple-600/5 to-transparent blur-3xl" />
-        <div className="absolute w-[600px] h-[600px] rounded-full border border-dashed border-[#4F8CFF]/10 animate-[spin_60s_linear_infinite]" />
+        <div className="w-[500px] h-[500px] rounded-full bg-radial from-[#10F5A0]/15 via-purple-600/5 to-transparent blur-3xl" />
+        <div className="absolute w-[600px] h-[600px] rounded-full border border-dashed border-[#10F5A0]/10 animate-[spin_60s_linear_infinite]" />
         <div className="absolute w-[420px] h-[420px] rounded-full border border-white/5" />
       </div>
 
@@ -136,7 +136,7 @@ export const Project3DDeck: React.FC<Project3DDeckProps> = ({ repos, onSelectLiv
               transition={{ duration: 0.6, ease: SIGNATURE_EASE }}
               className={`absolute top-0 w-[300px] sm:w-[360px] h-[380px] sm:h-[420px] rounded-3xl p-6 flex flex-col justify-between cursor-pointer transition-all ${
                 isActive
-                  ? 'bg-[#0f121d]/90 border-2 border-[#4F8CFF] shadow-[0_20px_50px_rgba(79,140,255,0.35)] backdrop-blur-2xl ring-1 ring-white/20'
+                  ? 'bg-[#0f121d]/90 border-2 border-[#10F5A0] shadow-[0_20px_50px_rgba(79,140,255,0.35)] backdrop-blur-2xl ring-1 ring-white/20'
                   : 'bg-[#0a0b0f]/80 border border-white/10 hover:border-white/20 backdrop-blur-md shadow-xl'
               }`}
             >
@@ -167,7 +167,7 @@ export const Project3DDeck: React.FC<Project3DDeckProps> = ({ repos, onSelectLiv
 
                 {/* Repo Title */}
                 <div>
-                  <h3 className="text-xl font-bold text-white tracking-tight group-hover:text-[#4F8CFF] transition-colors line-clamp-1">
+                  <h3 className="text-xl font-bold text-white tracking-tight group-hover:text-[#10F5A0] transition-colors line-clamp-1">
                     {repo.name}
                   </h3>
                   <p className="text-xs font-mono text-white/40 truncate">{repo.full_name}</p>
@@ -203,7 +203,7 @@ export const Project3DDeck: React.FC<Project3DDeckProps> = ({ repos, onSelectLiv
                           e.stopPropagation();
                           onSelectLiveDemo(repo);
                         }}
-                        className="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-[#4F8CFF] to-blue-600 hover:from-blue-500 hover:to-blue-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition-all shadow-[0_0_20px_rgba(79,140,255,0.5)] active:scale-95"
+                        className="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-[#10F5A0] to-blue-600 hover:from-blue-500 hover:to-blue-700 text-white text-xs font-bold flex items-center justify-center gap-2 transition-all shadow-[0_0_20px_rgba(79,140,255,0.5)] active:scale-95"
                       >
                         <Play className="w-3.5 h-3.5 fill-current" />
                         <span>Launch Live Demo</span>
@@ -279,7 +279,7 @@ export const Project3DDeck: React.FC<Project3DDeckProps> = ({ repos, onSelectLiv
               }}
               className={`transition-all rounded-full ${
                 i === activeIndex
-                  ? 'w-6 h-2 bg-[#4F8CFF] shadow-[0_0_10px_#4F8CFF]'
+                  ? 'w-6 h-2 bg-[#10F5A0] shadow-[0_0_10px_#10F5A0]'
                   : 'w-2 h-2 bg-white/20 hover:bg-white/40'
               }`}
             />
@@ -299,7 +299,7 @@ export const Project3DDeck: React.FC<Project3DDeckProps> = ({ repos, onSelectLiv
           onClick={() => setIsAutoSpin(!isAutoSpin)}
           className={`p-3 rounded-full border transition-all hover:scale-105 ${
             isAutoSpin
-              ? 'bg-[#4F8CFF]/20 border-[#4F8CFF]/50 text-[#4F8CFF]'
+              ? 'bg-[#10F5A0]/20 border-[#10F5A0]/50 text-[#10F5A0]'
               : 'bg-white/5 border-white/10 text-white/40 hover:text-white'
           }`}
           title={isAutoSpin ? 'Pause 3D Orbit' : 'Play 3D Orbit'}

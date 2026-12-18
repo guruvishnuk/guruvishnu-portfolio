@@ -15,7 +15,7 @@ export const PageShell: React.FC<PageShellProps> = ({ children }) => {
   useLenis();
 
   return (
-    <div className="relative min-h-screen bg-[#050505] text-[#F5F5F7] selection:bg-[#4F8CFF]/30 selection:text-white">
+    <div className="relative min-h-screen bg-[#050505] text-[#F5F5F7] selection:bg-[#10F5A0]/30 selection:text-white">
       <LoadingScreen />
       <ScrollProgress />
       <CustomCursor />

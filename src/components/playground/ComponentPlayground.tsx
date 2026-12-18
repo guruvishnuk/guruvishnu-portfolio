@@ -7,7 +7,7 @@ import { Sliders, RefreshCw, Zap, Play } from 'lucide-react';
 import { fadeInUp } from '../../lib/motion-variants';
 
 const colorSwatches = [
-  { name: 'Vercel Blue', value: '#4F8CFF' },
+  { name: 'Vercel Blue', value: '#10F5A0' },
   { name: 'Linear Emerald', value: '#10B981' },
   { name: 'Amber Glow', value: '#F59E0B' },
   { name: 'Framer Pink', value: '#EC4899' },
@@ -15,7 +15,7 @@ const colorSwatches = [
 ];
 
 export const ComponentPlayground: React.FC = () => {
-  const [accentColor, setAccentColor] = useState('#4F8CFF');
+  const [accentColor, setAccentColor] = useState('#10F5A0');
   const [animSpeed, setAnimSpeed] = useState(1);
   const [isAnimating, setIsAnimating] = useState(false);
 
@@ -42,7 +42,7 @@ export const ComponentPlayground: React.FC = () => {
           <div className="lg:col-span-5 space-y-6">
             <div className="space-y-3">
               <label className="text-xs font-mono uppercase tracking-wider text-[#8A8A8E] flex items-center gap-2">
-                <Sliders className="w-3.5 h-3.5 text-[#4F8CFF]" />
+                <Sliders className="w-3.5 h-3.5 text-[#10F5A0]" />
                 Accent Theme Token
               </label>
               <div className="flex flex-wrap gap-3">

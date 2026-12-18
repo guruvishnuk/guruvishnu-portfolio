@@ -14,8 +14,8 @@ export const HeroSection: React.FC = () => {
       className="relative min-h-[92vh] flex items-center justify-center pt-24 pb-16 px-6 overflow-hidden select-none"
     >
       {/* Background ambient radial gradients */}
-      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#4F8CFF]/10 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-10 right-10 w-[400px] h-[400px] bg-[#38BDF8]/5 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[520px] bg-[#10F5A0]/10 rounded-full blur-[150px] pointer-events-none animate-pulse-glow" />
+      <div className="absolute bottom-10 right-10 w-[440px] h-[440px] bg-[#7C5CFF]/10 rounded-full blur-[130px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         {/* Left Column — Copy & Intro */}
@@ -51,12 +51,14 @@ export const HeroSection: React.FC = () => {
           {/* Positioning Statement */}
           <motion.p
             variants={fadeInUp}
-            className="text-[#8A8A8E] text-base sm:text-lg md:text-xl leading-relaxed max-w-2xl font-sans"
+            className="text-[#94A3B8] text-base sm:text-lg md:text-xl leading-relaxed max-w-2xl font-sans"
           >
-            I'm a Frontend Engineer at{' '}
-            <strong className="text-[#F5F5F7] font-semibold">CandorWorks</strong> passionate about
-            building clean, fast, and responsive React applications. I focus on writing clean
-            TypeScript, building reusable UI component libraries, and optimizing frontend user experiences.
+            Full Stack + AI Developer at{' '}
+            <strong className="text-[#F4F7FB] font-semibold">CandorWorks</strong> with 1+ year of
+            professional frontend experience. I build responsive{' '}
+            <span className="text-[#10F5A0] font-medium">React & TypeScript</span> interfaces,{' '}
+            <span className="text-[#7C5CFF] font-medium">Python/FastAPI</span> backends, and{' '}
+            <span className="text-[#22D3EE] font-medium">RAG + pgvector</span> AI systems.
           </motion.p>
 
           {/* CTAs */}
@@ -78,7 +80,7 @@ export const HeroSection: React.FC = () => {
               href="/Guruvishnu_Kajagar_Resume.pdf"
               target="_blank"
             >
-              <Download className="w-4 h-4 text-[#4F8CFF]" />
+              <Download className="w-4 h-4 text-[#10F5A0]" />
               <span>Download Resume</span>
             </MagneticButton>
           </motion.div>
@@ -107,7 +109,7 @@ export const HeroSection: React.FC = () => {
           animate={{ y: [0, 6, 0] }}
           transition={{ repeat: Infinity, duration: 1.8, ease: 'easeInOut' }}
         >
-          <ArrowDown className="w-4 h-4 text-[#4F8CFF]" />
+          <ArrowDown className="w-4 h-4 text-[#10F5A0]" />
         </motion.div>
       </motion.div>
     </section>

@@ -9,7 +9,7 @@ export const Footer: React.FC = () => {
   return (
     <footer className="relative border-t border-white/10 bg-[#050505] py-16 px-6 overflow-hidden select-none">
       {/* Background glow */}
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-96 h-32 bg-[#4F8CFF]/5 blur-[80px] pointer-events-none" />
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-96 h-32 bg-[#10F5A0]/5 blur-[80px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto flex flex-col items-center gap-8 text-center relative z-10">
         {/* Quote */}
@@ -24,7 +24,7 @@ export const Footer: React.FC = () => {
             href="https://github.com/guruvishnuk"
             target="_blank"
             rel="noopener noreferrer"
-            className="p-3 rounded-full bg-white/5 border border-white/10 text-[#8A8A8E] hover:text-[#4F8CFF] hover:border-[#4F8CFF]/40 transition-colors"
+            className="p-3 rounded-full bg-white/5 border border-white/10 text-[#8A8A8E] hover:text-[#10F5A0] hover:border-[#10F5A0]/40 transition-colors"
             title="GitHub"
             data-cursor="hover"
           >
@@ -34,7 +34,7 @@ export const Footer: React.FC = () => {
             href="https://www.linkedin.com/in/guruvishnu-kajagar-/"
             target="_blank"
             rel="noopener noreferrer"
-            className="p-3 rounded-full bg-white/5 border border-white/10 text-[#8A8A8E] hover:text-[#4F8CFF] hover:border-[#4F8CFF]/40 transition-colors"
+            className="p-3 rounded-full bg-white/5 border border-white/10 text-[#8A8A8E] hover:text-[#10F5A0] hover:border-[#10F5A0]/40 transition-colors"
             title="LinkedIn"
             data-cursor="hover"
           >
@@ -42,7 +42,7 @@ export const Footer: React.FC = () => {
           </a>
           <a
             href="mailto:guruvishnu1927@gmail.com"
-            className="p-3 rounded-full bg-white/5 border border-white/10 text-[#8A8A8E] hover:text-[#4F8CFF] hover:border-[#4F8CFF]/40 transition-colors"
+            className="p-3 rounded-full bg-white/5 border border-white/10 text-[#8A8A8E] hover:text-[#10F5A0] hover:border-[#10F5A0]/40 transition-colors"
             title="Email guruvishnu1927@gmail.com"
             data-cursor="hover"
           >
@@ -62,7 +62,7 @@ export const Footer: React.FC = () => {
             data-cursor="hover"
           >
             <span>Back to top</span>
-            <div className="p-1.5 rounded-full bg-white/5 group-hover:bg-[#4F8CFF] group-hover:text-white transition-colors">
+            <div className="p-1.5 rounded-full bg-white/5 group-hover:bg-[#10F5A0] group-hover:text-white transition-colors">
               <ArrowUp className="w-3.5 h-3.5" />
             </div>
           </button>

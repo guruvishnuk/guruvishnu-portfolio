@@ -7,7 +7,7 @@ import { Zap, Brain, Code, Eye, Layers, BookOpen } from 'lucide-react';
 import { fadeInUp, staggerContainer } from '../../lib/motion-variants';
 
 const iconMap: Record<string, React.ReactNode> = {
-  perf: <Zap className="w-6 h-6 text-[#4F8CFF]" />,
+  perf: <Zap className="w-6 h-6 text-[#10F5A0]" />,
   think: <Brain className="w-6 h-6 text-purple-400" />,
   clean: <Code className="w-6 h-6 text-emerald-400" />,
   ux: <Eye className="w-6 h-6 text-rose-400" />,
@@ -44,13 +44,13 @@ export const PhilosophyGrid: React.FC = () => {
             <GlassCard
               glow
               className={`h-full flex flex-col justify-between p-6 sm:p-8 ${
-                item.highlight ? 'border-[#4F8CFF]/30 bg-[#4F8CFF]/5' : ''
+                item.highlight ? 'border-[#10F5A0]/30 bg-[#10F5A0]/5' : ''
               }`}
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
-                    {iconMap[item.id] || <Zap className="w-6 h-6 text-[#4F8CFF]" />}
+                    {iconMap[item.id] || <Zap className="w-6 h-6 text-[#10F5A0]" />}
                   </div>
                   {item.highlight && (
                     <Badge variant="accent">Core Differentiator</Badge>
@@ -60,7 +60,7 @@ export const PhilosophyGrid: React.FC = () => {
                 <h3 className="text-xl sm:text-2xl font-bold text-[#F5F5F7]">
                   {item.title}
                 </h3>
-                <p className="text-xs font-mono text-[#4F8CFF]">"{item.quote}"</p>
+                <p className="text-xs font-mono text-[#10F5A0]">"{item.quote}"</p>
                 <p className="text-[#8A8A8E] text-sm leading-relaxed font-sans">
                   {item.description}
                 </p>

@@ -84,7 +84,7 @@ export const ComponentTreeViz: React.FC<{ accentColor: string }> = ({ accentColo
   return (
     <div className="p-4 rounded-xl bg-black/50 border border-white/10 overflow-hidden space-y-2">
       <div className="flex items-center gap-2 text-xs font-mono text-[#8A8A8E] pb-2 border-b border-white/10">
-        <Layers className="w-4 h-4 text-[#4F8CFF]" />
+        <Layers className="w-4 h-4 text-[#10F5A0]" />
         <span>Component Tree Visualizer</span>
       </div>
       <TreeItem node={initialTree} accentColor={accentColor} />

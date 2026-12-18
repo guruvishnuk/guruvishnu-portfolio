@@ -46,7 +46,7 @@ export const LoadingScreen: React.FC = () => {
               />
               <motion.path
                 d="M30 68V32H44C52 32 58 37 58 45C58 53 52 58 44 58H30"
-                stroke="#4F8CFF"
+                stroke="#10F5A0"
                 strokeWidth="6"
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -56,7 +56,7 @@ export const LoadingScreen: React.FC = () => {
               />
               <motion.path
                 d="M50 50L68 68"
-                stroke="#4F8CFF"
+                stroke="#10F5A0"
                 strokeWidth="6"
                 strokeLinecap="round"
                 initial={{ pathLength: 0 }}
@@ -69,7 +69,7 @@ export const LoadingScreen: React.FC = () => {
                 GURUVISHNU.DEV
               </span>
               <motion.span
-                className="w-1.5 h-1.5 rounded-full bg-[#4F8CFF]"
+                className="w-1.5 h-1.5 rounded-full bg-[#10F5A0]"
                 animate={{ opacity: [0.2, 1, 0.2] }}
                 transition={{ repeat: Infinity, duration: 1 }}
               />

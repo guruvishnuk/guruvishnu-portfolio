@@ -25,7 +25,7 @@ export const InteractiveRoadmap: React.FC = () => {
         {/* Central Vertical SVG line */}
         <div className="absolute left-4 md:left-1/2 top-0 bottom-0 -translate-x-1/2 w-1 bg-white/10 rounded-full">
           <motion.div
-            className="w-full bg-gradient-to-b from-[#4F8CFF] via-[#38BDF8] to-[#4F8CFF] shadow-[0_0_15px_#4F8CFF]"
+            className="w-full bg-gradient-to-b from-[#10F5A0] via-[#38BDF8] to-[#10F5A0] shadow-[0_0_15px_#10F5A0]"
             initial={{ height: '0%' }}
             whileInView={{ height: '100%' }}
             viewport={{ once: true }}
@@ -58,14 +58,14 @@ export const InteractiveRoadmap: React.FC = () => {
                   onClick={() => setActiveNodeIndex(index)}
                   className={`absolute left-4 md:left-1/2 -translate-x-1/2 top-6 w-6 h-6 rounded-full border-2 cursor-pointer z-20 flex items-center justify-center transition-all duration-300 ${
                     isSelected
-                      ? 'bg-[#4F8CFF] border-white shadow-[0_0_20px_#4F8CFF] scale-125'
-                      : 'bg-[#0a0a0c] border-[#4F8CFF]/50 hover:border-[#4F8CFF]'
+                      ? 'bg-[#10F5A0] border-white shadow-[0_0_20px_#10F5A0] scale-125'
+                      : 'bg-[#0a0a0c] border-[#10F5A0]/50 hover:border-[#10F5A0]'
                   }`}
                   data-cursor="hover"
                 >
                   <span
                     className={`w-2 h-2 rounded-full ${
-                      isSelected ? 'bg-white' : 'bg-[#4F8CFF]'
+                      isSelected ? 'bg-white' : 'bg-[#10F5A0]'
                     }`}
                   />
                 </div>
@@ -75,26 +75,26 @@ export const InteractiveRoadmap: React.FC = () => {
                   <GlassCard
                     onClick={() => setActiveNodeIndex(index)}
                     className={`cursor-pointer transition-all duration-300 ${
-                      isSelected ? 'border-[#4F8CFF]/60 bg-white/[0.06] shadow-[0_0_30px_rgba(79,140,255,0.15)]' : ''
+                      isSelected ? 'border-[#10F5A0]/60 bg-white/[0.06] shadow-[0_0_30px_rgba(79,140,255,0.15)]' : ''
                     }`}
                     data-cursor="hover"
                   >
                     <div className="flex items-center justify-between gap-2 mb-3">
                       <Badge variant={item.active ? 'pulse' : 'glass'}>{item.year}</Badge>
                       <span className="text-xs font-mono text-[#8A8A8E] flex items-center gap-1">
-                        <Briefcase className="w-3.5 h-3.5 text-[#4F8CFF]" />
+                        <Briefcase className="w-3.5 h-3.5 text-[#10F5A0]" />
                         {item.company}
                       </span>
                     </div>
 
                     <h3 className="text-xl font-bold text-[#F5F5F7] mb-1">{item.title}</h3>
-                    <p className="text-xs font-mono text-[#4F8CFF] mb-3">{item.role}</p>
+                    <p className="text-xs font-mono text-[#10F5A0] mb-3">{item.role}</p>
 
                     <p className="text-[#8A8A8E] text-sm leading-relaxed mb-4">{item.description}</p>
 
                     {/* Impact Box */}
                     <div className="p-3 rounded-lg bg-white/5 border border-white/10 text-xs text-[#F5F5F7] space-y-2">
-                      <div className="flex items-center gap-1.5 text-[#4F8CFF] font-semibold">
+                      <div className="flex items-center gap-1.5 text-[#10F5A0] font-semibold">
                         <Zap className="w-3.5 h-3.5" />
                         <span>Key Impact</span>
                       </div>
@@ -104,7 +104,7 @@ export const InteractiveRoadmap: React.FC = () => {
                         {item.metrics.map((m, mIdx) => (
                           <span
                             key={mIdx}
-                            className="px-2 py-0.5 rounded bg-[#4F8CFF]/15 border border-[#4F8CFF]/30 text-[#4F8CFF] font-mono text-[11px]"
+                            className="px-2 py-0.5 rounded bg-[#10F5A0]/15 border border-[#10F5A0]/30 text-[#10F5A0] font-mono text-[11px]"
                           >
                             {m}
                           </span>

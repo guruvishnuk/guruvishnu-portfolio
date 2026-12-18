@@ -36,7 +36,7 @@ export const ContributionHeatmap: React.FC<ContributionHeatmapProps> = ({
           <span>Contribution Activity (2025 - 2026)</span>
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
         </div>
-        <span className="text-[#4F8CFF] font-semibold">{totalCommits} Commits</span>
+        <span className="text-[#10F5A0] font-semibold">{totalCommits} Commits</span>
       </div>
 
       <div className="overflow-x-auto pb-2 scrollbar-none">
@@ -44,11 +44,11 @@ export const ContributionHeatmap: React.FC<ContributionHeatmapProps> = ({
           {displayDays.map((item, idx) => {
             let intensityClass = 'bg-white/5 border border-white/5';
             if (item.intensity >= 3) {
-              intensityClass = 'bg-[#4F8CFF] shadow-[0_0_10px_#4F8CFF] border border-[#4F8CFF]';
+              intensityClass = 'bg-[#10F5A0] shadow-[0_0_10px_#10F5A0] border border-[#10F5A0]';
             } else if (item.intensity === 2) {
-              intensityClass = 'bg-[#4F8CFF]/70 border border-[#4F8CFF]/80';
+              intensityClass = 'bg-[#10F5A0]/70 border border-[#10F5A0]/80';
             } else if (item.intensity === 1) {
-              intensityClass = 'bg-[#4F8CFF]/35 border border-[#4F8CFF]/40';
+              intensityClass = 'bg-[#10F5A0]/35 border border-[#10F5A0]/40';
             }
 
             const tooltipText =
@@ -73,9 +73,9 @@ export const ContributionHeatmap: React.FC<ContributionHeatmapProps> = ({
         <span>Less</span>
         <div className="flex gap-1 items-center">
           <span className="w-2.5 h-2.5 rounded-sm bg-white/5 border border-white/5" title="No activity" />
-          <span className="w-2.5 h-2.5 rounded-sm bg-[#4F8CFF]/35" title="1-2 contributions" />
-          <span className="w-2.5 h-2.5 rounded-sm bg-[#4F8CFF]/70" title="3-5 contributions" />
-          <span className="w-2.5 h-2.5 rounded-sm bg-[#4F8CFF] shadow-[0_0_6px_#4F8CFF]" title="6+ contributions" />
+          <span className="w-2.5 h-2.5 rounded-sm bg-[#10F5A0]/35" title="1-2 contributions" />
+          <span className="w-2.5 h-2.5 rounded-sm bg-[#10F5A0]/70" title="3-5 contributions" />
+          <span className="w-2.5 h-2.5 rounded-sm bg-[#10F5A0] shadow-[0_0_6px_#10F5A0]" title="6+ contributions" />
         </div>
         <span>More</span>
       </div>

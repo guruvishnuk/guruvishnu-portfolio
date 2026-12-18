@@ -28,7 +28,7 @@ export const TestimonialsPlaceholder: React.FC = () => {
         <motion.div variants={fadeInUp}>
           <div className="p-8 rounded-2xl border-2 border-dashed border-white/15 bg-white/[0.02] backdrop-blur-xl relative overflow-hidden space-y-4">
             <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2 text-xs font-mono text-[#4F8CFF]">
+              <div className="flex items-center gap-2 text-xs font-mono text-[#10F5A0]">
                 <Lock className="w-3.5 h-3.5" />
                 <span>Reserved for CandorWorks Engineering Lead</span>
               </div>

@@ -47,7 +47,7 @@ export const CustomCursor: React.FC = () => {
     <>
       {/* Small dot */}
       <motion.div
-        className="fixed top-0 left-0 w-2.5 h-2.5 bg-[#4F8CFF] rounded-full pointer-events-none z-50 mix-blend-difference"
+        className="fixed top-0 left-0 w-2.5 h-2.5 bg-[#10F5A0] rounded-full pointer-events-none z-50 mix-blend-difference"
         animate={{
           x: x - 5,
           y: y - 5,
@@ -57,7 +57,7 @@ export const CustomCursor: React.FC = () => {
       />
       {/* Trailing glow ring */}
       <motion.div
-        className="fixed top-0 left-0 w-8 h-8 border border-[#4F8CFF]/40 rounded-full pointer-events-none z-40 bg-[#4F8CFF]/5 backdrop-blur-[1px]"
+        className="fixed top-0 left-0 w-8 h-8 border border-[#10F5A0]/40 rounded-full pointer-events-none z-40 bg-[#10F5A0]/5 backdrop-blur-[1px]"
         animate={{
           x: x - 16,
           y: y - 16,

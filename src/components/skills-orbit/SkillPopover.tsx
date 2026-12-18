@@ -22,7 +22,7 @@ export const SkillPopover: React.FC<SkillPopoverProps> = ({ skill, onClose }) =>
           exit={{ opacity: 0, scale: 0.9, y: 15 }}
           className="w-full max-w-md"
         >
-          <GlassCard className="relative p-6 border-[#4F8CFF]/40 bg-[#0a0a0c]/95 shadow-[0_0_50px_rgba(79,140,255,0.2)]">
+          <GlassCard className="relative p-6 border-[#10F5A0]/40 bg-[#0a0a0c]/95 shadow-[0_0_50px_rgba(79,140,255,0.2)]">
             <button
               onClick={onClose}
               className="absolute top-4 right-4 p-1.5 rounded-full bg-white/5 hover:bg-white/15 text-[#8A8A8E] hover:text-white transition-colors"
@@ -40,8 +40,8 @@ export const SkillPopover: React.FC<SkillPopoverProps> = ({ skill, onClose }) =>
               {skill.description}
             </p>
 
-            <div className="p-4 rounded-xl bg-[#4F8CFF]/10 border border-[#4F8CFF]/30 space-y-2">
-              <div className="flex items-center gap-2 text-[#4F8CFF] font-semibold text-xs uppercase tracking-wider">
+            <div className="p-4 rounded-xl bg-[#10F5A0]/10 border border-[#10F5A0]/30 space-y-2">
+              <div className="flex items-center gap-2 text-[#10F5A0] font-semibold text-xs uppercase tracking-wider">
                 <Award className="w-4 h-4" />
                 <span>Production Context</span>
               </div>

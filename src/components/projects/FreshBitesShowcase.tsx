@@ -33,7 +33,7 @@ export const FreshBitesShowcase: React.FC = () => {
           <h3 className="text-3xl sm:text-4xl font-bold text-[#F5F5F7]">
             {project.title}
           </h3>
-          <p className="text-lg text-[#4F8CFF] font-mono">{project.subtitle}</p>
+          <p className="text-lg text-[#10F5A0] font-mono">{project.subtitle}</p>
 
           {/* Tech Stack Pills */}
           <div className="flex flex-wrap gap-2 pt-2">
@@ -58,7 +58,7 @@ export const FreshBitesShowcase: React.FC = () => {
             </div>
 
             <div className="p-4 rounded-xl bg-white/5 border border-white/10 space-y-2">
-              <div className="flex items-center gap-1.5 text-[#4F8CFF] font-mono text-xs font-bold uppercase">
+              <div className="flex items-center gap-1.5 text-[#10F5A0] font-mono text-xs font-bold uppercase">
                 <Cpu className="w-3.5 h-3.5" />
                 <span>Approach</span>
               </div>
@@ -84,7 +84,7 @@ export const FreshBitesShowcase: React.FC = () => {
             )}
             {project.githubUrl && (
               <MagneticButton variant="glass" asAnchor href={project.githubUrl} target="_blank">
-                <Github className="w-4 h-4 text-[#4F8CFF]" />
+                <Github className="w-4 h-4 text-[#10F5A0]" />
                 <span>GitHub Code</span>
               </MagneticButton>
             )}

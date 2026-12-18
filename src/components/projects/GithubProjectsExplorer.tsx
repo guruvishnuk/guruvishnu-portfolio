@@ -108,7 +108,7 @@ export const GithubProjectsExplorer: React.FC = () => {
           Out-of-the-Box 3D Projects Showcase
         </h2>
         <p className="text-[#8A8A8E] text-base md:text-lg">
-          Experience <span className="text-[#4F8CFF] font-semibold">@guruvishnuk</span> GitHub repositories in animated 3D space.
+          Experience <span className="text-[#10F5A0] font-semibold">@guruvishnuk</span> GitHub repositories in animated 3D space.
           Select <span className="text-emerald-400 font-medium">"Live Demo"</span> to launch live applications directly.
         </p>
 
@@ -163,7 +163,7 @@ export const GithubProjectsExplorer: React.FC = () => {
                   {isActive && (
                     <motion.div
                       layoutId="activeView3DMode"
-                      className="absolute inset-0 bg-gradient-to-r from-[#4F8CFF] to-blue-600 rounded-xl shadow-[0_0_20px_rgba(79,140,255,0.4)]"
+                      className="absolute inset-0 bg-gradient-to-r from-[#10F5A0] to-blue-600 rounded-xl shadow-[0_0_20px_rgba(79,140,255,0.4)]"
                       transition={{ type: 'spring', stiffness: 400, damping: 30 }}
                     />
                   )}
@@ -212,14 +212,14 @@ export const GithubProjectsExplorer: React.FC = () => {
                     {isActive && (
                       <motion.div
                         layoutId="activeRepoCategory"
-                        className="absolute inset-0 bg-[#4F8CFF]/20 border border-[#4F8CFF]/40 rounded-xl"
+                        className="absolute inset-0 bg-[#10F5A0]/20 border border-[#10F5A0]/40 rounded-xl"
                         transition={{ type: 'spring', stiffness: 400, damping: 30 }}
                       />
                     )}
                     <span className="relative z-10 font-semibold">{cat.label}</span>
                     <span
                       className={`relative z-10 px-1.5 py-0.5 rounded-full text-[10px] font-mono ${
-                        isActive ? 'bg-[#4F8CFF] text-white' : 'bg-white/10 text-white/60'
+                        isActive ? 'bg-[#10F5A0] text-white' : 'bg-white/10 text-white/60'
                       }`}
                     >
                       {cat.count}
@@ -237,7 +237,7 @@ export const GithubProjectsExplorer: React.FC = () => {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search projects..."
-                className="w-full bg-[#0a0a0c] border border-white/10 rounded-xl pl-9 pr-4 py-2 text-xs md:text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-[#4F8CFF]/60 transition-colors"
+                className="w-full bg-[#0a0a0c] border border-white/10 rounded-xl pl-9 pr-4 py-2 text-xs md:text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-[#10F5A0]/60 transition-colors"
               />
               {searchQuery && (
                 <button
@@ -312,7 +312,7 @@ export const GithubProjectsExplorer: React.FC = () => {
                     layout
                     initial={{ opacity: 0, y: 15 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="group relative bg-[#0e1017] hover:bg-[#12151f] border border-white/10 hover:border-[#4F8CFF]/40 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 shadow-[0_10px_30px_rgba(0,0,0,0.4)] hover:shadow-[0_20px_40px_rgba(79,140,255,0.15)]"
+                    className="group relative bg-[#0e1017] hover:bg-[#12151f] border border-white/10 hover:border-[#10F5A0]/40 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 shadow-[0_10px_30px_rgba(0,0,0,0.4)] hover:shadow-[0_20px_40px_rgba(79,140,255,0.15)]"
                   >
                     <div className="space-y-3">
                       <div className="flex items-center justify-between gap-2">
@@ -332,7 +332,7 @@ export const GithubProjectsExplorer: React.FC = () => {
                         )}
                       </div>
 
-                      <h3 className="text-lg font-bold text-white group-hover:text-[#4F8CFF] transition-colors truncate">
+                      <h3 className="text-lg font-bold text-white group-hover:text-[#10F5A0] transition-colors truncate">
                         {repo.name}
                       </h3>
 
@@ -359,7 +359,7 @@ export const GithubProjectsExplorer: React.FC = () => {
                         {repo.hasLiveDemo ? (
                           <button
                             onClick={() => setSelectedPreviewRepo(repo)}
-                            className="flex-1 py-2 px-3 rounded-xl bg-[#4F8CFF] hover:bg-[#3b76e6] text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition-all shadow-[0_4px_15px_rgba(79,140,255,0.4)]"
+                            className="flex-1 py-2 px-3 rounded-xl bg-[#10F5A0] hover:bg-[#3b76e6] text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition-all shadow-[0_4px_15px_rgba(79,140,255,0.4)]"
                           >
                             <Play className="w-3.5 h-3.5 fill-current" />
                             <span>Live Demo</span>
