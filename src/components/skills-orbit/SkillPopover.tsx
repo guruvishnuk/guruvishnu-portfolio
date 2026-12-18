@@ -1,7 +1,7 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { SkillCategory } from '../../types/portfolio';
-import { X, CheckCircle, Award } from 'lucide-react';
+import { X, Award } from 'lucide-react';
 import { GlassCard } from '../ui/GlassCard';
 import { Badge } from '../ui/Badge';
 
@@ -11,16 +11,29 @@ interface SkillPopoverProps {
 }
 
 export const SkillPopover: React.FC<SkillPopoverProps> = ({ skill, onClose }) => {
-  if (!skill) return null;
+  useEffect(() => {
+    if (!skill) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        onClose();
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [skill, onClose]);
 
   return (
     <AnimatePresence>
-      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-md">
+      {skill && (
         <motion.div
-          initial={{ opacity: 0, scale: 0.9, y: 15 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
-          exit={{ opacity: 0, scale: 0.9, y: 15 }}
-          className="w-full max-w-md"
+          key="skill-popover-backdrop"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={onClose}
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-md"
         >
           <GlassCard className="relative p-6 border-[#10F5A0]/40 bg-[#0a0a0c]/95 shadow-[0_0_50px_rgba(79,140,255,0.2)]">
             <button
@@ -45,13 +58,27 @@ export const SkillPopover: React.FC<SkillPopoverProps> = ({ skill, onClose }) =>
                 <Award className="w-4 h-4" />
                 <span>Production Context</span>
               </div>
-              <p className="text-xs sm:text-sm text-[#F5F5F7] font-medium leading-normal">
-                "{skill.context}"
+
+              <h3 id="skill-popover-title" className="text-2xl font-bold text-[#F5F5F7] mb-2">
+                {skill.name}
+              </h3>
+              <p className="text-sm text-[#8A8A8E] leading-relaxed mb-6 font-sans">
+                {skill.description}
               </p>
-            </div>
-          </GlassCard>
+
+              <div className="p-4 rounded-xl bg-[#4F8CFF]/10 border border-[#4F8CFF]/30 space-y-2">
+                <div className="flex items-center gap-2 text-[#4F8CFF] font-semibold text-xs uppercase tracking-wider">
+                  <Award className="w-4 h-4" />
+                  <span>Production Context</span>
+                </div>
+                <p className="text-xs sm:text-sm text-[#F5F5F7] font-medium leading-normal">
+                  "{skill.context}"
+                </p>
+              </div>
+            </GlassCard>
+          </motion.div>
         </motion.div>
-      </div>
+      )}
     </AnimatePresence>
   );
 };

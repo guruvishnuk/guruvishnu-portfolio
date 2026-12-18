@@ -33,6 +33,13 @@ export const OrbitSystem: React.FC = () => {
   const backendSkills = skillsData.filter((s) => s.ring === 'Backend');
   const craftSkills = skillsData.filter((s) => s.ring === 'Craft');
 
+  const handleSkillKeyDown = (e: React.KeyboardEvent, skill: SkillCategory) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      setSelectedSkill(skill);
+    }
+  };
+
   return (
     <section id="skills" className="py-24 px-6 max-w-7xl mx-auto relative overflow-hidden">
       <SkillPopover skill={selectedSkill} onClose={() => setSelectedSkill(null)} />
@@ -76,8 +83,12 @@ export const OrbitSystem: React.FC = () => {
               return (
                 <div
                   key={idx}
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`Inspect ${skill.name} skill details`}
                   onClick={() => setSelectedSkill(skill)}
-                  className="absolute pointer-events-auto cursor-pointer"
+                  onKeyDown={(e) => handleSkillKeyDown(e, skill)}
+                  className="absolute pointer-events-auto cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4F8CFF] rounded-full"
                   style={{
                     left: `calc(50% + ${x}px - 22px)`,
                     top: `calc(50% + ${y}px - 22px)`,
@@ -118,8 +129,12 @@ export const OrbitSystem: React.FC = () => {
               return (
                 <div
                   key={idx}
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`Inspect ${skill.name} skill details`}
                   onClick={() => setSelectedSkill(skill)}
-                  className="absolute pointer-events-auto cursor-pointer"
+                  onKeyDown={(e) => handleSkillKeyDown(e, skill)}
+                  className="absolute pointer-events-auto cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4F8CFF] rounded-full"
                   style={{
                     left: `calc(50% + ${x}px - 22px)`,
                     top: `calc(50% + ${y}px - 22px)`,
@@ -160,8 +175,12 @@ export const OrbitSystem: React.FC = () => {
               return (
                 <div
                   key={idx}
+                  role="button"
+                  tabIndex={0}
+                  aria-label={`Inspect ${skill.name} skill details`}
                   onClick={() => setSelectedSkill(skill)}
-                  className="absolute pointer-events-auto cursor-pointer"
+                  onKeyDown={(e) => handleSkillKeyDown(e, skill)}
+                  className="absolute pointer-events-auto cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4F8CFF] rounded-full"
                   style={{
                     left: `calc(50% + ${x}px - 22px)`,
                     top: `calc(50% + ${y}px - 22px)`,
@@ -192,7 +211,11 @@ export const OrbitSystem: React.FC = () => {
         {skillsData.map((skill, idx) => (
           <GlassCard
             key={idx}
+            role="button"
+            tabIndex={0}
+            aria-label={`Inspect ${skill.name} skill details`}
             onClick={() => setSelectedSkill(skill)}
+            onKeyDown={(e) => handleSkillKeyDown(e, skill)}
             className="p-3 flex items-center gap-3 cursor-pointer"
           >
             <div className="p-2 rounded-lg bg-white/5 border border-white/10">

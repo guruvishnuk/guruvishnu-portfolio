@@ -42,15 +42,15 @@ const QUICK_PROMPTS: QuickPrompt[] = [
 const KNOWLEDGE_BASE: Record<string, string> = {
   who: `**Guruvishnu Kajagar** is a passionate Frontend Engineer based in Pune, India. He currently works at **CandorWorks**, building clean, fast, and responsive React applications. He specialises in TypeScript, reusable UI component libraries, and frontend performance optimisation.`,
 
-  tech: `Guruvishnu's technology stack across his repositories includes:\n\n• **Frontend** — React 18/19, TypeScript, Next.js 14/16 (App Router & NextAuth v5), React Router\n• **Styling & UI** — Tailwind CSS v3/v4, shadcn/ui, Radix UI, CodeMirror\n• **Animation & 3D** — Motion (Framer Motion), GSAP, Lenis, Three.js / R3F\n• **Backend** — Python (FastAPI, Django 4.2, SQLAlchemy, Alembic), Java (Spring Boot, JPA/Hibernate, Maven), Node.js / Express 5\n• **Databases** — PostgreSQL (Supabase), MySQL, SQLite\n• **DevOps & Tools** — Git, GitHub Actions (Pytest, Flake8, TSC), Vercel, Render, Postman, Chrome DevTools`,
+  tech: `Guruvishnu's technology stack across his repositories includes:\n\n• **Frontend** — React 18/19, TypeScript, Next.js 14/16 (App Router & NextAuth v5), React Router\n• **Styling & UI** — Tailwind CSS v3/v4, shadcn/ui, Radix UI, CodeMirror\n• **Animation & 3D** — Motion (Framer Motion), GSAP, Lenis, Three.js / R3F\n• **Backend & AI** — Python (FastAPI, Django 4.2, SQLAlchemy, Alembic, Groq RAG, BAAI Reranking), Java (Spring Boot, JPA/Hibernate, Maven), Node.js / Express 5\n• **Databases** — PostgreSQL (Supabase & pgvector), MySQL, SQLite\n• **DevOps & Tools** — Git, GitHub Actions (Pytest, Flake8, TSC), Vercel, Render, Postman, Chrome DevTools`,
 
   experience: `Guruvishnu is currently a **Frontend Engineer at CandorWorks** where he builds production-grade React applications, designs reusable component systems, and optimises frontend performance. He is passionate about clean code, strong typing with TypeScript, and delivering pixel-perfect user interfaces.`,
 
-  projects: `Guruvishnu's real projects:\n\n💻 **CodeLab** — Next.js 14 + FastAPI + Supabase PostgreSQL interactive coding platform with Python editor, OAuth & GitHub Actions CI (codelab-amber.vercel.app).\n\n🛍️ **ShreevaFashions** — React 19 + FastAPI + SQLite saree catalog storefront, WhatsApp lead modal & admin portal.\n\n👥 **EMS** — Java Spring Boot + JPA + MySQL REST API with React 19 + TypeScript + shadcn/ui frontend.\n\n🍽️ **Fresh Bites** — React 18 + TypeScript + Vite + Three.js recipe & ingredient-kit app (fresh-bites-foodrecipe.vercel.app).\n\n🗳️ **Secure E-Voting** — Django 4.2 + Pillow iris biometric voting & xhtml2pdf reporting system.\n\n💼 **Portfolio** — React 19 + TypeScript + Vite with live GitHub telemetry and Nodemailer SMTP inquiry form.`,
+  projects: `Guruvishnu's real projects:\n\n🤖 **RAG Compliance Copilot** — FastAPI + PostgreSQL (pgvector) + BAAI hybrid search/reranking + Groq RAG + React for grounded contract Q&A with page-level citations.\n\n💻 **CodeLab** — Next.js 14 + FastAPI + Supabase PostgreSQL interactive coding platform with Python editor, OAuth & GitHub Actions CI (codelab-amber.vercel.app).\n\n🛍️ **ShreevaFashions** — React 19 + FastAPI + SQLite saree catalog storefront, WhatsApp lead modal & admin portal.\n\n👥 **EMS** — Java Spring Boot + JPA + MySQL REST API with React 19 + TypeScript + shadcn/ui frontend.\n\n🍽️ **Fresh Bites** — React 18 + TypeScript + Vite + Three.js recipe & ingredient-kit app (fresh-bites-foodrecipe.vercel.app).\n\n🗳️ **Secure E-Voting** — Django 4.2 + Pillow iris biometric voting & xhtml2pdf reporting system.\n\n💼 **Portfolio** — React 19 + TypeScript + Vite with live GitHub telemetry and project inquiry form.`,
 
   contact: `You can reach Guruvishnu at:\n\n📧 **Email** — guruvishnuk.work@gmail.com\n🔗 **LinkedIn** — linkedin.com/in/guruvishnu-kajagar-\n🐙 **GitHub** — github.com/guruvishnuk`,
 
-  hire: `Guruvishnu is **available to build custom projects and for frontend roles**! If you have an app, e-commerce store, 3D website, or dashboard you want built, you can submit your project requirements, budget, and timeline directly in the **"Let's Build Your Project"** section of this site. Your request is transmitted straight to his inbox via authenticated SMTP protocol!`,
+  hire: `Guruvishnu is **available to build custom projects and for frontend roles**! Share your idea in plain words using the **"Let's Build Your Project"** form below and he'll reply within 24 hours.`,
 };
 
 /* ------------------------------------------------------------------ */
@@ -66,7 +66,7 @@ const generateResponse = (query: string): string => {
     return KNOWLEDGE_BASE.tech;
   if (q.includes('experience') || q.includes('work') || q.includes('job') || q.includes('candor') || q.includes('company'))
     return KNOWLEDGE_BASE.experience;
-  if (q.includes('project') || q.includes('portfolio') || q.includes('built') || q.includes('freshbite') || q.includes('app'))
+  if (q.includes('project') || q.includes('portfolio') || q.includes('built') || q.includes('freshbite') || q.includes('app') || q.includes('rag') || q.includes('copilot'))
     return KNOWLEDGE_BASE.projects;
   if (q.includes('contact') || q.includes('email') || q.includes('reach') || q.includes('linkedin') || q.includes('github'))
     return KNOWLEDGE_BASE.contact;
