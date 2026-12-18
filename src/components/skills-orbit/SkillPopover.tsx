@@ -65,7 +65,6 @@ export const SkillPopover: React.FC<SkillPopoverProps> = ({ skill, onClose }) =>
               </p>
             </div>
             </GlassCard>
-          </motion.div>
         </motion.div>
       )}
     </AnimatePresence>
