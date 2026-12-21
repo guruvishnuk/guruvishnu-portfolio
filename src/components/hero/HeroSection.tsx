@@ -27,7 +27,7 @@ export const HeroSection: React.FC = () => {
           <span className="text-[#7C5CFF]">✦</span>
           <span>React 19 · TypeScript · FastAPI · pgvector</span>
           <span className="text-[#10F5A0]">✦</span>
-          <span>Naukri BrandQuezt #21 · Best Coder (JSpiders)</span>
+          <span>JSpiders #21 · Best Coder (JSpiders)</span>
           <span className="text-[#E6C78B]">✦</span>
           <span>CandorWorks · Alacrity Trade Platform</span>
           <span className="text-[#10F5A0]">✦</span>

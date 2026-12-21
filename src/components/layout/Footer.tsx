@@ -12,6 +12,13 @@ export const Footer: React.FC = () => {
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[500px] h-36 bg-[#E6C78B]/6 blur-[90px] pointer-events-none" />
 
       <div className="max-w-6xl mx-auto flex flex-col items-center gap-8 text-center relative z-10">
+        {/* Signature Logo */}
+        <img
+          src="/logo-signature.png"
+          alt="Guruvishnu Kajagar"
+          className="h-16 sm:h-20 w-auto object-contain invert opacity-90 hover:opacity-100 transition-opacity drop-shadow-[0_0_24px_rgba(230,199,139,0.2)]"
+        />
+
         {/* Quote */}
         <p className="font-[family-name:var(--font-editorial)] italic text-2xl md:text-3xl text-[#94A3B8] max-w-xl tracking-wide">
           "Great software isn't built by accident.{' '}

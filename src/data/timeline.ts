@@ -32,8 +32,8 @@ export const timelineData: TimelineMilestone[] = [
     description:
       'Graduated in Computer Science & Engineering while building full-stack and AI-powered applications including Compliance & Contract Intelligence Copilot (RAG + pgvector) and Interactive 3D Developer Portfolio.',
     impact:
-      'Ranked #21 in Naukri BrandQuezt Java Full Stack Development (June 2025) and shipped production-grade RAG & 3D web applications.',
-    metrics: ['B.E. CSE (2025)', 'Naukri BrandQuezt #21', 'RAG & 3D Web'],
+      'Ranked #21 in JSpiders Java Full Stack Development (June 2025) and shipped production-grade RAG & 3D web applications.',
+    metrics: ['B.E. CSE (2025)', 'JSpiders #21', 'RAG & 3D Web'],
   },
   {
     year: 'Oct 2022 – Nov 2022',
